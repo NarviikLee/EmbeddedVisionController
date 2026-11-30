@@ -85,6 +85,20 @@ if __name__ == "__main__":
 
     last_target_seen_time = None
     target_lost = False
+
+    # =========================
+    # Tracking Performance Statistics
+    # =========================
+    total_frames = 0
+    detected_frames = 0
+
+    total_pan_error = 0.0
+    total_tilt_error = 0.0
+
+    total_frame_time = 0.0
+
+    uart_command_count = 0
+    target_lost_count = 0
     try:
         cap = cv2.VideoCapture(0)
         ser = connect_serial()
@@ -104,7 +118,7 @@ if __name__ == "__main__":
 
             # 팬틸트 장착 방향 보정
             frame = cv2.flip(frame, -1)
-
+            total_frames += 1
             input_tensor = preprocess_frame(
                 frame,
                 input_details[0]["shape"]
@@ -132,6 +146,7 @@ if __name__ == "__main__":
             target = find_target(results)
 
             if target is not None:
+
                 last_target_seen_time = time.monotonic()
                 target_lost = False
                 raw_center_x = target["center_x"]
@@ -327,6 +342,10 @@ if __name__ == "__main__":
                     (255, 0, 255),
                     -1
                 )
+                detected_frames += 1
+                total_pan_error += abs(pan_error)
+                total_tilt_error += abs(tilt_error)
+
                 if should_send_pan or should_send_tilt:
 
                     pan_command = (
@@ -342,7 +361,8 @@ if __name__ == "__main__":
                         pan_command,
                         tilt_command,
                     )
-
+                    if sent_bytes > 0:
+                        uart_command_count += 1
                     # if args.verbose:
                     print(
                         f"TX MOVE -> {pan_command},{tilt_command} "
@@ -359,7 +379,7 @@ if __name__ == "__main__":
                         last_tilt_move_time = now
             elif (not target_lost and last_target_seen_time is not None and time.monotonic() - last_target_seen_time >= TARGET_LOST_TIMEOUT):
                 target_lost = True
-                
+                target_lost_count += 1
                 filtered_center_x = None
                 filtered_center_y = None
 
@@ -372,7 +392,7 @@ if __name__ == "__main__":
                 print("[INFO] Target lost for 1 second")
 
             elapsed = time.monotonic() - start_time
-
+            total_frame_time += elapsed
             if elapsed > 0:
                 fps = 1.0 / elapsed
 
@@ -408,7 +428,19 @@ if __name__ == "__main__":
         )
 
     finally:
+        # print("[INFO] Cleaning up...")
+        # if ser is not None and ser.is_open:
+        #     ser.close()
+        #     print("[INFO] Serial port closed")
+
+        # if cap is not None:
+        #     cap.release()
+        #     print("[INFO] Camera released")
+
+        # if not args.headless:
+        #     cv2.destroyAllWindows()
         print("[INFO] Cleaning up...")
+
         if ser is not None and ser.is_open:
             ser.close()
             print("[INFO] Serial port closed")
@@ -419,3 +451,31 @@ if __name__ == "__main__":
 
         if not args.headless:
             cv2.destroyAllWindows()
+
+        # =========================
+        # Tracking Performance Summary
+        # =========================
+        avg_fps = (
+            total_frames / total_frame_time
+            if total_frame_time > 0 else 0.0
+        )
+
+        avg_pan_error = (
+            total_pan_error / detected_frames
+            if detected_frames > 0 else 0.0
+        )
+
+        avg_tilt_error = (
+            total_tilt_error / detected_frames
+            if detected_frames > 0 else 0.0
+        )
+
+        print("\n========== Tracking Summary ==========")
+        print(f"Total frames        : {total_frames}")
+        print(f"Detected frames     : {detected_frames}")
+        print(f"Average FPS         : {avg_fps:.2f}")
+        print(f"Average PAN error   : {avg_pan_error:.2f} px")
+        print(f"Average TILT error  : {avg_tilt_error:.2f} px")
+        print(f"Target lost events  : {target_lost_count}")
+        print(f"UART commands sent  : {uart_command_count}")
+        print("======================================")
