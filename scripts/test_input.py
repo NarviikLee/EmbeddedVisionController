@@ -19,6 +19,12 @@ from communication.serial_comm import (
     send_move
 )
 
+TILT_ENTER_DEAD_ZONE = 35
+TILT_EXIT_DEAD_ZONE = 55
+
+# PAN_ENTER_DEAD_ZONE = 45
+# PAN_EXIT_DEAD_ZONE = 70
+
 
 def find_target(results, target_label="person"):
     candidates = [
@@ -208,8 +214,10 @@ if __name__ == "__main__":
                     filtered_center_y,
                     frame_height,
                     previous_tilt_direction,
-                    enter_dead_zone=45,
-                    exit_dead_zone=70,
+                    # enter_dead_zone=45,
+                    # exit_dead_zone=70,
+                    enter_dead_zone=TILT_ENTER_DEAD_ZONE,
+                    exit_dead_zone=TILT_EXIT_DEAD_ZONE,
                 )
 
                 previous_pan_direction = pan_direction
@@ -293,12 +301,12 @@ if __name__ == "__main__":
                 frame_center_y = frame_height // 2
 
                 # UP/DOWN 시작 기준
-                up_exit_line = frame_center_y - 70
-                down_exit_line = frame_center_y + 70
+                up_exit_line = frame_center_y - TILT_EXIT_DEAD_ZONE
+                down_exit_line = frame_center_y + TILT_EXIT_DEAD_ZONE
 
                 # UP/DOWN 종료 기준
-                up_enter_line = frame_center_y - 45
-                down_enter_line = frame_center_y + 45
+                up_enter_line = frame_center_y - TILT_ENTER_DEAD_ZONE
+                down_enter_line = frame_center_y + TILT_ENTER_DEAD_ZONE
 
                 # 화면 중앙선
                 cv2.line(res, (0, frame_center_y), (frame_width, frame_center_y),
