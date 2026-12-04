@@ -19,8 +19,8 @@ from communication.serial_comm import (
     send_move
 )
 
-TILT_ENTER_DEAD_ZONE = 35
-TILT_EXIT_DEAD_ZONE = 55
+TILT_ENTER_DEAD_ZONE = 45
+TILT_EXIT_DEAD_ZONE = 70
 
 # PAN_ENTER_DEAD_ZONE = 45
 # PAN_EXIT_DEAD_ZONE = 70
