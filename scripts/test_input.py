@@ -1,6 +1,7 @@
 import cv2
 import argparse
 import time
+from datetime import datetime
 
 from vision.detector import (
     load_label,
@@ -19,6 +20,11 @@ from communication.serial_comm import (
     send_move
 )
 
+MODEL_PATH = "models/efficientdet_lite0.tflite"
+PAN_ENTER_DEAD_ZONE = 60
+PAN_EXIT_DEAD_ZONE = 85
+PAN_INTERVALS = (0.20, 0.30, 0.40, 0.50)
+TILT_INTERVALS = (0.30, 0.40, 0.50, 0.60)
 TILT_ENTER_DEAD_ZONE = 45
 TILT_EXIT_DEAD_ZONE = 70
 
@@ -56,9 +62,11 @@ if __name__ == "__main__":
     )
 
     args = parser.parse_args()
+    run_started_at = datetime.now().astimezone().isoformat(timespec="seconds")
+    config_logged = False
 
     interpreter, input_details, output_details = load_model(
-        "models/efficientdet_lite0.tflite"
+        MODEL_PATH
     )
 
     labels = load_label(
@@ -124,6 +132,14 @@ if __name__ == "__main__":
 
             # 팬틸트 장착 방향 보정
             frame = cv2.flip(frame, -1)
+            if not config_logged:
+                print(f"[CONFIG] started_at={run_started_at}")
+                print(f"[CONFIG] model={MODEL_PATH} camera={frame.shape[1]}x{frame.shape[0]} (first frame)")
+                print(f"[CONFIG] PAN enter={PAN_ENTER_DEAD_ZONE} exit={PAN_EXIT_DEAD_ZONE} alpha={alpha_x}")
+                print(f"[CONFIG] TILT enter={TILT_ENTER_DEAD_ZONE} exit={TILT_EXIT_DEAD_ZONE} alpha={alpha_y}")
+                print(f"[CONFIG] PAN intervals_s={PAN_INTERVALS} TILT intervals_s={TILT_INTERVALS} abs_error_px=(>150, >100, >70, otherwise)")
+                print("[CONFIG] direction change=immediate; CENTER=on entry; STEP=unknown (firmware-managed)")
+                config_logged = True
             total_frames += 1
             input_tensor = preprocess_frame(
                 frame,
@@ -203,8 +219,8 @@ if __name__ == "__main__":
                     filtered_center_x,
                     frame_width,
                     previous_pan_direction,
-                    enter_dead_zone=60,
-                    exit_dead_zone=85,
+                    enter_dead_zone=PAN_ENTER_DEAD_ZONE,
+                    exit_dead_zone=PAN_EXIT_DEAD_ZONE,
                 )
 
                 # -------------------------
@@ -240,13 +256,13 @@ if __name__ == "__main__":
                 abs_pan_error = abs(pan_error)
 
                 if abs_pan_error > 150:
-                    pan_move_interval = 0.20
+                    pan_move_interval = PAN_INTERVALS[0]
                 elif abs_pan_error > 100:
-                    pan_move_interval = 0.30
+                    pan_move_interval = PAN_INTERVALS[1]
                 elif abs_pan_error > 70:
-                    pan_move_interval = 0.40
+                    pan_move_interval = PAN_INTERVALS[2]
                 else:
-                    pan_move_interval = 0.50
+                    pan_move_interval = PAN_INTERVALS[3]
 
                 should_send_pan = False
 
@@ -267,13 +283,13 @@ if __name__ == "__main__":
                         should_send_pan = True
                 abs_tilt_error = abs(tilt_error)
                 if abs_tilt_error > 150:
-                    tilt_move_interval = 0.30
+                    tilt_move_interval = TILT_INTERVALS[0]
                 elif abs_tilt_error > 100:
-                    tilt_move_interval = 0.40
+                    tilt_move_interval = TILT_INTERVALS[1]
                 elif abs_tilt_error > 70:
-                    tilt_move_interval = 0.50
+                    tilt_move_interval = TILT_INTERVALS[2]
                 else:
-                    tilt_move_interval = 0.60
+                    tilt_move_interval = TILT_INTERVALS[3]
 
                 # =========================
                 # TILT 전송
