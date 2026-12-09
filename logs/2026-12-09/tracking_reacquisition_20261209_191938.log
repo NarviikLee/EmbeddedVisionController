@@ -1,0 +1,1311 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+[CONFIG] started_at=2026-12-09T19:19:38+09:00
+[CONFIG] model=models/efficientdet_lite0.tflite camera=640x480 (first frame)
+[CONFIG] PAN enter=60 exit=85 alpha=0.4
+[CONFIG] TILT enter=45 exit=70 alpha=0.4
+[CONFIG] PAN intervals_s=(0.2, 0.3, 0.4, 0.5) TILT intervals_s=(0.3, 0.4, 0.5, 0.6) abs_error_px=(>150, >100, >70, otherwise)
+[CONFIG] direction change=immediate; CENTER=on entry; STEP=unknown (firmware-managed)
+{'label': 'person', 'score': 0.87109375, 'center_x': 319, 'center_y': 239, 'bbox': (139, 1, 500, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+TX MOVE -> CENTER,UP (15 bytes)
+FPS: 0.88, Frame Time: 1131.6 ms
+{'label': 'person', 'score': 0.90625, 'center_x': 325, 'center_y': 239, 'bbox': (145, 1, 506, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 332, 'center_y': 239, 'bbox': (145, 1, 519, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.921875, 'center_x': 332, 'center_y': 239, 'bbox': (145, 1, 519, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 326, 'center_y': 239, 'bbox': (128, 5, 524, 474)}
+TILT=UP, bbox_center_y=239, target_y=169, filtered_y=167.8, error_y=-72.2
+FPS: 4.94, Frame Time: 202.4 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 288, 'center_y': 239, 'bbox': (59, 1, 517, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.5, error_y=-72.5
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.9453125, 'center_x': 301, 'center_y': 239, 'bbox': (110, 5, 492, 474)}
+TILT=UP, bbox_center_y=239, target_y=169, filtered_y=168.1, error_y=-71.9
+{'label': 'person', 'score': 0.94921875, 'center_x': 338, 'center_y': 239, 'bbox': (167, 1, 509, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.7, error_y=-72.3
+{'label': 'person', 'score': 0.90625, 'center_x': 376, 'center_y': 239, 'bbox': (208, 1, 544, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.4, error_y=-72.6
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.921875, 'center_x': 369, 'center_y': 239, 'bbox': (198, 1, 541, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.2, error_y=-72.8
+FPS: 4.99, Frame Time: 200.2 ms
+{'label': 'person', 'score': 0.94921875, 'center_x': 350, 'center_y': 239, 'bbox': (173, 0, 528, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.1, error_y=-72.9
+{'label': 'person', 'score': 0.94921875, 'center_x': 252, 'center_y': 239, 'bbox': (3, 2, 502, 477)}
+TILT=UP, bbox_center_y=239, target_y=168, filtered_y=167.5, error_y=-72.5
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.9453125, 'center_x': 247, 'center_y': 239, 'bbox': (7, 0, 488, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.3, error_y=-72.7
+{'label': 'person', 'score': 0.93359375, 'center_x': 236, 'center_y': 239, 'bbox': (4, 0, 468, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.2, error_y=-72.8
+{'label': 'person', 'score': 0.921875, 'center_x': 231, 'center_y': 239, 'bbox': (0, 0, 462, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.1, error_y=-72.9
+TX MOVE -> HOLD,UP (13 bytes)
+FPS: 4.87, Frame Time: 205.4 ms
+{'label': 'person', 'score': 0.921875, 'center_x': 235, 'center_y': 239, 'bbox': (2, 0, 469, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.1, error_y=-72.9
+{'label': 'person', 'score': 0.921875, 'center_x': 231, 'center_y': 239, 'bbox': (0, 0, 462, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+{'label': 'person', 'score': 0.90625, 'center_x': 233, 'center_y': 239, 'bbox': (0, 0, 467, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.921875, 'center_x': 236, 'center_y': 239, 'bbox': (0, 0, 472, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 236, 'center_y': 239, 'bbox': (4, 0, 468, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+FPS: 4.93, Frame Time: 203.0 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 236, 'center_y': 247, 'bbox': (0, 15, 472, 479)}
+TILT=UP, bbox_center_y=247, target_y=177, filtered_y=171.0, error_y=-69.0
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.90625, 'center_x': 236, 'center_y': 247, 'bbox': (4, 19, 468, 476)}
+TILT=UP, bbox_center_y=247, target_y=178, filtered_y=173.8, error_y=-66.2
+{'label': 'person', 'score': 0.890625, 'center_x': 236, 'center_y': 249, 'bbox': (0, 27, 473, 471)}
+TILT=UP, bbox_center_y=249, target_y=182, filtered_y=177.1, error_y=-62.9
+{'label': 'person', 'score': 0.8515625, 'center_x': 236, 'center_y': 271, 'bbox': (7, 63, 465, 479)}
+TILT=UP, bbox_center_y=271, target_y=208, filtered_y=189.4, error_y=-50.6
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.8515625, 'center_x': 227, 'center_y': 272, 'bbox': (2, 66, 452, 479)}
+TILT=CENTER, bbox_center_y=272, target_y=210, filtered_y=197.7, error_y=-42.3
+TX MOVE -> LEFT,CENTER (17 bytes)
+FPS: 4.80, Frame Time: 208.5 ms
+{'label': 'person', 'score': 0.83984375, 'center_x': 227, 'center_y': 272, 'bbox': (2, 66, 452, 479)}
+TILT=CENTER, bbox_center_y=272, target_y=210, filtered_y=202.6, error_y=-37.4
+{'label': 'person', 'score': 0.7890625, 'center_x': 244, 'center_y': 279, 'bbox': (7, 80, 482, 478)}
+TILT=CENTER, bbox_center_y=279, target_y=219, filtered_y=209.2, error_y=-30.8
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.81640625, 'center_x': 235, 'center_y': 279, 'bbox': (2, 80, 469, 478)}
+TILT=CENTER, bbox_center_y=279, target_y=219, filtered_y=213.1, error_y=-26.9
+{'label': 'person', 'score': 0.81640625, 'center_x': 236, 'center_y': 279, 'bbox': (11, 80, 461, 478)}
+TILT=CENTER, bbox_center_y=279, target_y=219, filtered_y=215.5, error_y=-24.5
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.80078125, 'center_x': 235, 'center_y': 295, 'bbox': (2, 111, 469, 479)}
+TILT=CENTER, bbox_center_y=295, target_y=239, filtered_y=224.9, error_y=-15.1
+FPS: 4.96, Frame Time: 201.5 ms
+{'label': 'person', 'score': 0.80078125, 'center_x': 257, 'center_y': 289, 'bbox': (24, 101, 491, 477)}
+TILT=CENTER, bbox_center_y=289, target_y=232, filtered_y=227.7, error_y=-12.3
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.80078125, 'center_x': 244, 'center_y': 291, 'bbox': (11, 104, 478, 479)}
+TILT=CENTER, bbox_center_y=291, target_y=235, filtered_y=230.6, error_y=-9.4
+{'label': 'person', 'score': 0.7734375, 'center_x': 275, 'center_y': 282, 'bbox': (33, 91, 517, 474)}
+TILT=CENTER, bbox_center_y=282, target_y=225, filtered_y=228.4, error_y=-11.6
+{'label': 'person', 'score': 0.7890625, 'center_x': 284, 'center_y': 282, 'bbox': (51, 91, 517, 474)}
+TILT=CENTER, bbox_center_y=282, target_y=225, filtered_y=227.0, error_y=-13.0
+TX MOVE -> CENTER,HOLD (17 bytes)
+{'label': 'person', 'score': 0.81640625, 'center_x': 319, 'center_y': 282, 'bbox': (59, 91, 580, 474)}
+TILT=CENTER, bbox_center_y=282, target_y=225, filtered_y=226.2, error_y=-13.8
+FPS: 4.97, Frame Time: 201.0 ms
+{'label': 'person', 'score': 0.83984375, 'center_x': 355, 'center_y': 295, 'bbox': (142, 114, 568, 477)}
+TILT=CENTER, bbox_center_y=295, target_y=241, filtered_y=232.1, error_y=-7.9
+{'label': 'person', 'score': 0.7578125, 'center_x': 412, 'center_y': 307, 'bbox': (234, 136, 591, 479)}
+TILT=CENTER, bbox_center_y=307, target_y=256, filtered_y=241.7, error_y=1.7
+{'label': 'person', 'score': 0.81640625, 'center_x': 447, 'center_y': 325, 'bbox': (275, 178, 620, 472)}
+TILT=CENTER, bbox_center_y=325, target_y=280, filtered_y=257.0, error_y=17.0
+{'label': 'person', 'score': 0.7890625, 'center_x': 452, 'center_y': 343, 'bbox': (291, 208, 613, 478)}
+TILT=CENTER, bbox_center_y=343, target_y=302, filtered_y=275.0, error_y=35.0
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.8828125, 'center_x': 432, 'center_y': 359, 'bbox': (291, 241, 574, 478)}
+TILT=CENTER, bbox_center_y=359, target_y=323, filtered_y=294.2, error_y=54.2
+FPS: 5.01, Frame Time: 199.6 ms
+{'label': 'person', 'score': 0.83984375, 'center_x': 438, 'center_y': 376, 'bbox': (304, 274, 572, 479)}
+TILT=DOWN, bbox_center_y=376, target_y=345, filtered_y=314.5, error_y=74.5
+TX MOVE -> RIGHT,DOWN (16 bytes)
+{'label': 'person', 'score': 0.8515625, 'center_x': 462, 'center_y': 387, 'bbox': (332, 300, 592, 475)}
+TILT=DOWN, bbox_center_y=387, target_y=361, filtered_y=333.1, error_y=93.1
+{'label': 'person', 'score': 0.7890625, 'center_x': 462, 'center_y': 404, 'bbox': (327, 331, 597, 477)}
+TILT=DOWN, bbox_center_y=404, target_y=382, filtered_y=352.7, error_y=112.7
+TX MOVE -> RIGHT,DOWN (16 bytes)
+{'label': 'person', 'score': 0.66796875, 'center_x': 453, 'center_y': 421, 'bbox': (311, 366, 595, 477)}
+TILT=DOWN, bbox_center_y=421, target_y=404, filtered_y=373.2, error_y=133.2
+FPS: 5.03, Frame Time: 199.0 ms
+[INFO] Target lost for 1 second
+FPS: 4.85, Frame Time: 206.3 ms
+FPS: 5.00, Frame Time: 200.1 ms
+{'label': 'person', 'score': 0.70703125, 'center_x': 341, 'center_y': 410, 'bbox': (224, 342, 458, 478)}
+TILT=DOWN, bbox_center_y=410, target_y=389, filtered_y=389.0, error_y=149.0
+TX MOVE -> CENTER,DOWN (17 bytes)
+{'label': 'person', 'score': 0.72265625, 'center_x': 351, 'center_y': 387, 'bbox': (231, 300, 472, 475)}
+TILT=DOWN, bbox_center_y=387, target_y=361, filtered_y=377.8, error_y=137.8
+{'label': 'person', 'score': 0.7734375, 'center_x': 360, 'center_y': 387, 'bbox': (237, 300, 484, 475)}
+TILT=DOWN, bbox_center_y=387, target_y=361, filtered_y=371.1, error_y=131.1
+TX MOVE -> HOLD,DOWN (15 bytes)
+{'label': 'person', 'score': 0.7734375, 'center_x': 369, 'center_y': 391, 'bbox': (253, 305, 486, 477)}
+TILT=DOWN, bbox_center_y=391, target_y=365, filtered_y=368.6, error_y=128.6
+FPS: 5.08, Frame Time: 196.8 ms
+{'label': 'person', 'score': 0.7890625, 'center_x': 364, 'center_y': 391, 'bbox': (248, 305, 481, 477)}
+TILT=DOWN, bbox_center_y=391, target_y=365, filtered_y=367.2, error_y=127.2
+TX MOVE -> HOLD,DOWN (15 bytes)
+{'label': 'person', 'score': 0.7734375, 'center_x': 355, 'center_y': 391, 'bbox': (241, 305, 470, 477)}
+TILT=DOWN, bbox_center_y=391, target_y=365, filtered_y=366.3, error_y=126.3
+{'label': 'person', 'score': 0.80078125, 'center_x': 356, 'center_y': 390, 'bbox': (239, 303, 473, 478)}
+TILT=DOWN, bbox_center_y=390, target_y=364, filtered_y=365.4, error_y=125.4
+TX MOVE -> HOLD,DOWN (15 bytes)
+{'label': 'person', 'score': 0.7890625, 'center_x': 356, 'center_y': 391, 'bbox': (237, 305, 475, 477)}
+TILT=DOWN, bbox_center_y=391, target_y=365, filtered_y=365.2, error_y=125.2
+{'label': 'person', 'score': 0.80078125, 'center_x': 360, 'center_y': 390, 'bbox': (246, 303, 475, 478)}
+TILT=DOWN, bbox_center_y=390, target_y=364, filtered_y=364.7, error_y=124.7
+TX MOVE -> HOLD,DOWN (15 bytes)
+FPS: 5.00, Frame Time: 200.0 ms
+{'label': 'person', 'score': 0.81640625, 'center_x': 360, 'center_y': 390, 'bbox': (248, 303, 473, 478)}
+TILT=DOWN, bbox_center_y=390, target_y=364, filtered_y=364.4, error_y=124.4
+{'label': 'person', 'score': 0.80078125, 'center_x': 360, 'center_y': 388, 'bbox': (248, 299, 473, 477)}
+TILT=DOWN, bbox_center_y=388, target_y=361, filtered_y=363.1, error_y=123.1
+TX MOVE -> HOLD,DOWN (15 bytes)
+{'label': 'person', 'score': 0.81640625, 'center_x': 364, 'center_y': 387, 'bbox': (252, 297, 477, 478)}
+TILT=DOWN, bbox_center_y=387, target_y=360, filtered_y=361.8, error_y=121.8
+{'label': 'person', 'score': 0.828125, 'center_x': 360, 'center_y': 373, 'bbox': (248, 268, 473, 478)}
+TILT=DOWN, bbox_center_y=373, target_y=341, filtered_y=353.5, error_y=113.5
+TX MOVE -> HOLD,DOWN (15 bytes)
+{'label': 'person', 'score': 0.83984375, 'center_x': 355, 'center_y': 372, 'bbox': (243, 266, 468, 479)}
+TILT=DOWN, bbox_center_y=372, target_y=340, filtered_y=348.1, error_y=108.1
+FPS: 4.88, Frame Time: 204.8 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 357, 'center_y': 359, 'bbox': (235, 241, 479, 478)}
+TILT=DOWN, bbox_center_y=359, target_y=323, filtered_y=338.1, error_y=98.1
+{'label': 'person', 'score': 0.90625, 'center_x': 357, 'center_y': 359, 'bbox': (237, 239, 477, 479)}
+TILT=DOWN, bbox_center_y=359, target_y=323, filtered_y=332.0, error_y=92.0
+TX MOVE -> HOLD,DOWN (15 bytes)
+{'label': 'person', 'score': 0.8984375, 'center_x': 363, 'center_y': 347, 'bbox': (245, 215, 481, 479)}
+TILT=DOWN, bbox_center_y=347, target_y=307, filtered_y=322.0, error_y=82.0
+{'label': 'person', 'score': 0.8984375, 'center_x': 362, 'center_y': 347, 'bbox': (242, 215, 483, 479)}
+TILT=DOWN, bbox_center_y=347, target_y=307, filtered_y=316.0, error_y=76.0
+{'label': 'person', 'score': 0.921875, 'center_x': 359, 'center_y': 342, 'bbox': (241, 205, 477, 479)}
+TILT=DOWN, bbox_center_y=342, target_y=300, filtered_y=309.6, error_y=69.6
+TX MOVE -> HOLD,DOWN (15 bytes)
+FPS: 4.74, Frame Time: 211.0 ms
+{'label': 'person', 'score': 0.921875, 'center_x': 359, 'center_y': 336, 'bbox': (243, 196, 475, 476)}
+TILT=DOWN, bbox_center_y=336, target_y=294, filtered_y=303.4, error_y=63.4
+{'label': 'person', 'score': 0.921875, 'center_x': 359, 'center_y': 342, 'bbox': (241, 205, 477, 479)}
+TILT=DOWN, bbox_center_y=342, target_y=300, filtered_y=302.0, error_y=62.0
+{'label': 'person', 'score': 0.92578125, 'center_x': 359, 'center_y': 323, 'bbox': (241, 170, 477, 476)}
+TILT=DOWN, bbox_center_y=323, target_y=277, filtered_y=292.0, error_y=52.0
+TX MOVE -> HOLD,DOWN (15 bytes)
+{'label': 'person', 'score': 0.93359375, 'center_x': 359, 'center_y': 326, 'bbox': (241, 173, 477, 479)}
+TILT=DOWN, bbox_center_y=326, target_y=280, filtered_y=287.2, error_y=47.2
+{'label': 'person', 'score': 0.93359375, 'center_x': 355, 'center_y': 323, 'bbox': (237, 167, 474, 479)}
+TILT=CENTER, bbox_center_y=323, target_y=276, filtered_y=282.7, error_y=42.7
+TX MOVE -> HOLD,CENTER (17 bytes)
+FPS: 5.00, Frame Time: 199.9 ms
+{'label': 'person', 'score': 0.94921875, 'center_x': 359, 'center_y': 317, 'bbox': (241, 156, 477, 479)}
+TILT=CENTER, bbox_center_y=317, target_y=269, filtered_y=277.2, error_y=37.2
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 317, 'bbox': (228, 156, 482, 479)}
+TILT=CENTER, bbox_center_y=317, target_y=269, filtered_y=273.9, error_y=33.9
+{'label': 'person', 'score': 0.9140625, 'center_x': 351, 'center_y': 317, 'bbox': (224, 159, 479, 476)}
+TILT=CENTER, bbox_center_y=317, target_y=269, filtered_y=272.0, error_y=32.0
+{'label': 'person', 'score': 0.9453125, 'center_x': 355, 'center_y': 303, 'bbox': (240, 128, 471, 479)}
+TILT=CENTER, bbox_center_y=303, target_y=250, filtered_y=263.2, error_y=23.2
+{'label': 'person', 'score': 0.93359375, 'center_x': 359, 'center_y': 303, 'bbox': (239, 128, 480, 479)}
+TILT=CENTER, bbox_center_y=303, target_y=250, filtered_y=257.9, error_y=17.9
+FPS: 5.05, Frame Time: 198.1 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 355, 'center_y': 300, 'bbox': (233, 123, 478, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=253.1, error_y=13.1
+{'label': 'person', 'score': 0.9375, 'center_x': 355, 'center_y': 300, 'bbox': (233, 123, 478, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=250.3, error_y=10.3
+{'label': 'person', 'score': 0.9375, 'center_x': 355, 'center_y': 299, 'bbox': (233, 119, 478, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=248.2, error_y=8.2
+{'label': 'person', 'score': 0.9453125, 'center_x': 355, 'center_y': 299, 'bbox': (233, 119, 478, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=246.9, error_y=6.9
+{'label': 'person', 'score': 0.93359375, 'center_x': 355, 'center_y': 299, 'bbox': (233, 119, 478, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=246.1, error_y=6.1
+FPS: 5.04, Frame Time: 198.4 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 355, 'center_y': 299, 'bbox': (235, 119, 476, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.7, error_y=5.7
+{'label': 'person', 'score': 0.94921875, 'center_x': 363, 'center_y': 299, 'bbox': (249, 119, 477, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.4, error_y=5.4
+{'label': 'person', 'score': 0.94140625, 'center_x': 363, 'center_y': 299, 'bbox': (249, 119, 477, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.2, error_y=5.2
+{'label': 'person', 'score': 0.9453125, 'center_x': 359, 'center_y': 293, 'bbox': (243, 113, 475, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=242.7, error_y=2.7
+{'label': 'person', 'score': 0.9453125, 'center_x': 359, 'center_y': 299, 'bbox': (241, 119, 477, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=243.6, error_y=3.6
+FPS: 4.94, Frame Time: 202.3 ms
+{'label': 'person', 'score': 0.9453125, 'center_x': 359, 'center_y': 299, 'bbox': (243, 119, 475, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.2, error_y=4.2
+{'label': 'person', 'score': 0.9453125, 'center_x': 359, 'center_y': 299, 'bbox': (243, 119, 475, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.5, error_y=4.5
+{'label': 'person', 'score': 0.94140625, 'center_x': 359, 'center_y': 299, 'bbox': (243, 119, 475, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.7, error_y=4.7
+{'label': 'person', 'score': 0.94140625, 'center_x': 359, 'center_y': 299, 'bbox': (241, 119, 477, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.8, error_y=4.8
+{'label': 'person', 'score': 0.94921875, 'center_x': 355, 'center_y': 299, 'bbox': (240, 119, 471, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.9, error_y=4.9
+FPS: 4.88, Frame Time: 205.0 ms
+{'label': 'person', 'score': 0.94140625, 'center_x': 359, 'center_y': 299, 'bbox': (243, 119, 475, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.9, error_y=4.9
+{'label': 'person', 'score': 0.9453125, 'center_x': 359, 'center_y': 299, 'bbox': (243, 119, 475, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.0, error_y=5.0
+{'label': 'person', 'score': 0.94921875, 'center_x': 359, 'center_y': 299, 'bbox': (241, 119, 477, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.0, error_y=5.0
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 299, 'bbox': (237, 119, 474, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.0, error_y=5.0
+{'label': 'person', 'score': 0.92578125, 'center_x': 344, 'center_y': 293, 'bbox': (226, 113, 462, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=242.6, error_y=2.6
+FPS: 5.06, Frame Time: 197.7 ms
+{'label': 'person', 'score': 0.9375, 'center_x': 344, 'center_y': 299, 'bbox': (228, 119, 460, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=243.6, error_y=3.6
+{'label': 'person', 'score': 0.92578125, 'center_x': 344, 'center_y': 293, 'bbox': (228, 113, 460, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=241.7, error_y=1.7
+{'label': 'person', 'score': 0.93359375, 'center_x': 347, 'center_y': 293, 'bbox': (229, 113, 466, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=240.6, error_y=0.6
+{'label': 'person', 'score': 0.92578125, 'center_x': 347, 'center_y': 293, 'bbox': (229, 113, 466, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=240.0, error_y=-0.0
+{'label': 'person', 'score': 0.92578125, 'center_x': 351, 'center_y': 299, 'bbox': (231, 119, 472, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=242.0, error_y=2.0
+FPS: 4.71, Frame Time: 212.1 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 351, 'center_y': 299, 'bbox': (233, 119, 470, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=243.2, error_y=3.2
+{'label': 'person', 'score': 0.92578125, 'center_x': 351, 'center_y': 299, 'bbox': (231, 119, 472, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=243.9, error_y=3.9
+{'label': 'person', 'score': 0.92578125, 'center_x': 351, 'center_y': 299, 'bbox': (233, 119, 470, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.3, error_y=4.3
+{'label': 'person', 'score': 0.9375, 'center_x': 347, 'center_y': 300, 'bbox': (232, 123, 463, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=245.0, error_y=5.0
+{'label': 'person', 'score': 0.9375, 'center_x': 351, 'center_y': 300, 'bbox': (233, 123, 470, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=245.4, error_y=5.4
+FPS: 5.04, Frame Time: 198.3 ms
+{'label': 'person', 'score': 0.9375, 'center_x': 351, 'center_y': 300, 'bbox': (236, 123, 467, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=245.6, error_y=5.6
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 300, 'bbox': (236, 123, 467, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=245.8, error_y=5.8
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 300, 'bbox': (236, 123, 467, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=245.9, error_y=5.9
+{'label': 'person', 'score': 0.93359375, 'center_x': 351, 'center_y': 299, 'bbox': (233, 119, 470, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.5, error_y=5.5
+{'label': 'person', 'score': 0.93359375, 'center_x': 347, 'center_y': 299, 'bbox': (229, 119, 466, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.3, error_y=5.3
+FPS: 5.01, Frame Time: 199.5 ms
+{'label': 'person', 'score': 0.94140625, 'center_x': 347, 'center_y': 299, 'bbox': (232, 119, 463, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.2, error_y=5.2
+{'label': 'person', 'score': 0.93359375, 'center_x': 347, 'center_y': 294, 'bbox': (229, 117, 466, 471)}
+TILT=CENTER, bbox_center_y=294, target_y=240, filtered_y=243.1, error_y=3.1
+{'label': 'person', 'score': 0.9375, 'center_x': 347, 'center_y': 299, 'bbox': (232, 119, 463, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=243.9, error_y=3.9
+{'label': 'person', 'score': 0.93359375, 'center_x': 347, 'center_y': 293, 'bbox': (229, 113, 466, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=241.9, error_y=1.9
+{'label': 'person', 'score': 0.93359375, 'center_x': 351, 'center_y': 299, 'bbox': (236, 119, 467, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=243.2, error_y=3.2
+FPS: 4.99, Frame Time: 200.6 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 351, 'center_y': 299, 'bbox': (236, 119, 467, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=243.9, error_y=3.9
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 299, 'bbox': (236, 119, 467, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.3, error_y=4.3
+{'label': 'person', 'score': 0.93359375, 'center_x': 351, 'center_y': 299, 'bbox': (231, 119, 472, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.6, error_y=4.6
+{'label': 'person', 'score': 0.93359375, 'center_x': 347, 'center_y': 299, 'bbox': (232, 119, 463, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.8, error_y=4.8
+{'label': 'person', 'score': 0.93359375, 'center_x': 351, 'center_y': 299, 'bbox': (233, 119, 470, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.9, error_y=4.9
+FPS: 4.94, Frame Time: 202.3 ms
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 299, 'bbox': (236, 119, 467, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.9, error_y=4.9
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 299, 'bbox': (233, 119, 470, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.9, error_y=4.9
+{'label': 'person', 'score': 0.9375, 'center_x': 347, 'center_y': 299, 'bbox': (232, 119, 463, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.0, error_y=5.0
+{'label': 'person', 'score': 0.92578125, 'center_x': 347, 'center_y': 299, 'bbox': (229, 119, 466, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.0, error_y=5.0
+{'label': 'person', 'score': 0.93359375, 'center_x': 347, 'center_y': 293, 'bbox': (232, 113, 463, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=242.6, error_y=2.6
+FPS: 4.91, Frame Time: 203.7 ms
+{'label': 'person', 'score': 0.921875, 'center_x': 344, 'center_y': 299, 'bbox': (228, 119, 460, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=243.6, error_y=3.6
+{'label': 'person', 'score': 0.9375, 'center_x': 340, 'center_y': 299, 'bbox': (226, 119, 454, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.1, error_y=4.1
+{'label': 'person', 'score': 0.92578125, 'center_x': 332, 'center_y': 293, 'bbox': (220, 113, 444, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=242.1, error_y=2.1
+{'label': 'person', 'score': 0.92578125, 'center_x': 328, 'center_y': 293, 'bbox': (216, 113, 440, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=240.8, error_y=0.8
+{'label': 'person', 'score': 0.9375, 'center_x': 332, 'center_y': 299, 'bbox': (216, 119, 448, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=242.5, error_y=2.5
+FPS: 4.96, Frame Time: 201.5 ms
+{'label': 'person', 'score': 0.92578125, 'center_x': 355, 'center_y': 297, 'bbox': (235, 116, 476, 479)}
+TILT=CENTER, bbox_center_y=297, target_y=243, filtered_y=242.7, error_y=2.7
+{'label': 'person', 'score': 0.93359375, 'center_x': 367, 'center_y': 299, 'bbox': (249, 119, 485, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=243.6, error_y=3.6
+{'label': 'person', 'score': 0.9140625, 'center_x': 375, 'center_y': 297, 'bbox': (236, 116, 514, 479)}
+TILT=CENTER, bbox_center_y=297, target_y=243, filtered_y=243.4, error_y=3.4
+{'label': 'person', 'score': 0.93359375, 'center_x': 371, 'center_y': 303, 'bbox': (227, 128, 516, 479)}
+TILT=CENTER, bbox_center_y=303, target_y=250, filtered_y=246.0, error_y=6.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 393, 'center_y': 359, 'bbox': (246, 241, 540, 478)}
+TILT=CENTER, bbox_center_y=359, target_y=323, filtered_y=276.8, error_y=36.8
+FPS: 4.98, Frame Time: 200.9 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 457, 'center_y': 350, 'bbox': (302, 221, 612, 479)}
+TILT=CENTER, bbox_center_y=350, target_y=311, filtered_y=290.5, error_y=50.5
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.70703125, 'center_x': 547, 'center_y': 311, 'bbox': (459, 150, 636, 473)}
+TILT=CENTER, bbox_center_y=311, target_y=263, filtered_y=279.5, error_y=39.5
+FPS: 4.89, Frame Time: 204.7 ms
+[INFO] Target lost for 1 second
+FPS: 4.94, Frame Time: 202.4 ms
+FPS: 5.07, Frame Time: 197.2 ms
+FPS: 5.10, Frame Time: 196.0 ms
+FPS: 5.01, Frame Time: 199.4 ms
+FPS: 5.05, Frame Time: 198.2 ms
+FPS: 5.04, Frame Time: 198.3 ms
+FPS: 5.06, Frame Time: 197.7 ms
+FPS: 5.07, Frame Time: 197.3 ms
+FPS: 5.08, Frame Time: 196.7 ms
+FPS: 5.00, Frame Time: 200.2 ms
+FPS: 5.00, Frame Time: 200.1 ms
+FPS: 4.88, Frame Time: 204.9 ms
+FPS: 5.12, Frame Time: 195.2 ms
+FPS: 4.98, Frame Time: 200.9 ms
+FPS: 4.71, Frame Time: 212.4 ms
+FPS: 4.68, Frame Time: 213.8 ms
+FPS: 4.64, Frame Time: 215.6 ms
+FPS: 4.62, Frame Time: 216.3 ms
+FPS: 4.54, Frame Time: 220.0 ms
+FPS: 4.61, Frame Time: 217.1 ms
+FPS: 4.95, Frame Time: 201.9 ms
+FPS: 5.08, Frame Time: 197.0 ms
+FPS: 4.83, Frame Time: 207.2 ms
+{'label': 'person', 'score': 0.60546875, 'center_x': 92, 'center_y': 428, 'bbox': (0, 377, 185, 479)}
+TILT=DOWN, bbox_center_y=428, target_y=412, filtered_y=412.0, error_y=172.0
+TX MOVE -> LEFT,DOWN (15 bytes)
+{'label': 'person', 'score': 0.73828125, 'center_x': 69, 'center_y': 401, 'bbox': (2, 328, 136, 475)}
+TILT=DOWN, bbox_center_y=401, target_y=379, filtered_y=398.8, error_y=158.8
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.73828125, 'center_x': 78, 'center_y': 402, 'bbox': (1, 330, 155, 474)}
+TILT=DOWN, bbox_center_y=402, target_y=380, filtered_y=391.3, error_y=151.3
+TX MOVE -> LEFT,DOWN (15 bytes)
+{'label': 'person', 'score': 0.72265625, 'center_x': 81, 'center_y': 418, 'bbox': (1, 358, 161, 478)}
+TILT=DOWN, bbox_center_y=418, target_y=400, filtered_y=394.8, error_y=154.8
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.70703125, 'center_x': 93, 'center_y': 420, 'bbox': (0, 363, 186, 478)}
+TILT=DOWN, bbox_center_y=420, target_y=403, filtered_y=398.1, error_y=158.1
+TX MOVE -> LEFT,DOWN (15 bytes)
+FPS: 4.64, Frame Time: 215.7 ms
+{'label': 'person', 'score': 0.7890625, 'center_x': 99, 'center_y': 410, 'bbox': (3, 343, 195, 477)}
+TILT=DOWN, bbox_center_y=410, target_y=389, filtered_y=394.4, error_y=154.4
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.70703125, 'center_x': 138, 'center_y': 382, 'bbox': (54, 285, 223, 479)}
+TILT=DOWN, bbox_center_y=382, target_y=352, filtered_y=377.5, error_y=137.5
+TX MOVE -> LEFT,DOWN (15 bytes)
+{'label': 'person', 'score': 0.81640625, 'center_x': 175, 'center_y': 336, 'bbox': (88, 195, 262, 477)}
+TILT=DOWN, bbox_center_y=336, target_y=293, filtered_y=343.7, error_y=103.7
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.8828125, 'center_x': 208, 'center_y': 293, 'bbox': (108, 113, 308, 474)}
+TILT=DOWN, bbox_center_y=293, target_y=239, filtered_y=301.8, error_y=61.8
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.86328125, 'center_x': 204, 'center_y': 281, 'bbox': (102, 91, 306, 472)}
+TILT=CENTER, bbox_center_y=281, target_y=224, filtered_y=270.7, error_y=30.7
+TX MOVE -> HOLD,CENTER (17 bytes)
+FPS: 5.01, Frame Time: 199.8 ms
+{'label': 'person', 'score': 0.7890625, 'center_x': 243, 'center_y': 269, 'bbox': (148, 64, 338, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=245.2, error_y=5.2
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.7734375, 'center_x': 264, 'center_y': 263, 'bbox': (162, 55, 366, 472)}
+TILT=CENTER, bbox_center_y=263, target_y=200, filtered_y=227.1, error_y=-12.9
+{'label': 'person', 'score': 0.83984375, 'center_x': 303, 'center_y': 257, 'bbox': (201, 37, 405, 478)}
+TILT=CENTER, bbox_center_y=257, target_y=191, filtered_y=212.7, error_y=-27.3
+{'label': 'person', 'score': 0.828125, 'center_x': 336, 'center_y': 255, 'bbox': (234, 32, 438, 479)}
+TILT=CENTER, bbox_center_y=255, target_y=188, filtered_y=202.8, error_y=-37.2
+TX MOVE -> CENTER,HOLD (17 bytes)
+{'label': 'person', 'score': 0.9140625, 'center_x': 351, 'center_y': 260, 'bbox': (255, 42, 448, 479)}
+TILT=CENTER, bbox_center_y=260, target_y=194, filtered_y=199.3, error_y=-40.7
+FPS: 4.97, Frame Time: 201.3 ms
+{'label': 'person', 'score': 0.8984375, 'center_x': 355, 'center_y': 260, 'bbox': (257, 42, 454, 479)}
+TILT=CENTER, bbox_center_y=260, target_y=194, filtered_y=197.2, error_y=-42.8
+{'label': 'person', 'score': 0.7578125, 'center_x': 379, 'center_y': 256, 'bbox': (269, 36, 489, 477)}
+TILT=CENTER, bbox_center_y=256, target_y=190, filtered_y=194.3, error_y=-45.7
+{'label': 'person', 'score': 0.6875, 'center_x': 388, 'center_y': 258, 'bbox': (288, 38, 488, 479)}
+TILT=CENTER, bbox_center_y=258, target_y=192, filtered_y=193.4, error_y=-46.6
+{'label': 'person', 'score': 0.66796875, 'center_x': 395, 'center_y': 256, 'bbox': (309, 36, 482, 477)}
+TILT=CENTER, bbox_center_y=256, target_y=190, filtered_y=192.0, error_y=-48.0
+{'label': 'person', 'score': 0.80078125, 'center_x': 400, 'center_y': 260, 'bbox': (312, 42, 488, 479)}
+TILT=CENTER, bbox_center_y=260, target_y=194, filtered_y=192.8, error_y=-47.2
+FPS: 4.94, Frame Time: 202.4 ms
+{'label': 'person', 'score': 0.7890625, 'center_x': 400, 'center_y': 260, 'bbox': (312, 42, 488, 479)}
+TILT=CENTER, bbox_center_y=260, target_y=194, filtered_y=193.3, error_y=-46.7
+{'label': 'person', 'score': 0.80078125, 'center_x': 399, 'center_y': 260, 'bbox': (313, 42, 486, 479)}
+TILT=CENTER, bbox_center_y=260, target_y=194, filtered_y=193.6, error_y=-46.4
+{'label': 'person', 'score': 0.80078125, 'center_x': 399, 'center_y': 260, 'bbox': (313, 42, 486, 479)}
+TILT=CENTER, bbox_center_y=260, target_y=194, filtered_y=193.7, error_y=-46.3
+{'label': 'person', 'score': 0.81640625, 'center_x': 400, 'center_y': 255, 'bbox': (312, 32, 488, 479)}
+TILT=CENTER, bbox_center_y=255, target_y=188, filtered_y=191.4, error_y=-48.6
+{'label': 'person', 'score': 0.6484375, 'center_x': 388, 'center_y': 251, 'bbox': (297, 24, 479, 479)}
+TILT=CENTER, bbox_center_y=251, target_y=183, filtered_y=188.1, error_y=-51.9
+FPS: 4.89, Frame Time: 204.5 ms
+{'label': 'keyboard', 'score': 0.60546875, 'center_x': 89, 'center_y': 402, 'bbox': (0, 329, 179, 476)}
+TILT=CENTER, bbox_center_y=246, target_y=177, filtered_y=183.6, error_y=-56.4
+{'label': 'keyboard', 'score': 0.5859375, 'center_x': 89, 'center_y': 402, 'bbox': (0, 329, 179, 476)}
+TILT=CENTER, bbox_center_y=246, target_y=177, filtered_y=181.0, error_y=-59.0
+{'label': 'person', 'score': 0.72265625, 'center_x': 392, 'center_y': 241, 'bbox': (294, 8, 490, 474)}
+TILT=CENTER, bbox_center_y=241, target_y=171, filtered_y=177.0, error_y=-63.0
+{'label': 'person', 'score': 0.83984375, 'center_x': 407, 'center_y': 238, 'bbox': (311, 0, 504, 476)}
+TILT=CENTER, bbox_center_y=238, target_y=166, filtered_y=172.6, error_y=-67.4
+{'label': 'person', 'score': 0.828125, 'center_x': 412, 'center_y': 237, 'bbox': (310, 0, 514, 475)}
+TILT=UP, bbox_center_y=237, target_y=166, filtered_y=170.0, error_y=-70.0
+TX MOVE -> HOLD,UP (13 bytes)
+FPS: 4.97, Frame Time: 201.3 ms
+{'label': 'person', 'score': 0.83984375, 'center_x': 407, 'center_y': 238, 'bbox': (302, 0, 513, 476)}
+TILT=UP, bbox_center_y=238, target_y=166, filtered_y=168.4, error_y=-71.6
+{'label': 'person', 'score': 0.7890625, 'center_x': 398, 'center_y': 239, 'bbox': (287, 0, 509, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.8, error_y=-72.2
+{'label': 'person', 'score': 0.86328125, 'center_x': 407, 'center_y': 239, 'bbox': (288, 0, 527, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.5, error_y=-72.5
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.8984375, 'center_x': 432, 'center_y': 239, 'bbox': (313, 0, 552, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.3, error_y=-72.7
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.921875, 'center_x': 437, 'center_y': 239, 'bbox': (302, 0, 573, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.2, error_y=-72.8
+FPS: 4.71, Frame Time: 212.5 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 442, 'center_y': 239, 'bbox': (307, 0, 578, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.1, error_y=-72.9
+TX MOVE -> RIGHT,UP (14 bytes)
+{'label': 'person', 'score': 0.90625, 'center_x': 437, 'center_y': 239, 'bbox': (302, 0, 573, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.1, error_y=-72.9
+{'label': 'person', 'score': 0.9140625, 'center_x': 432, 'center_y': 239, 'bbox': (297, 0, 568, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.8828125, 'center_x': 427, 'center_y': 239, 'bbox': (287, 0, 568, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.8828125, 'center_x': 404, 'center_y': 239, 'bbox': (269, 1, 539, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+TX MOVE -> RIGHT,HOLD (16 bytes)
+FPS: 4.92, Frame Time: 203.1 ms
+{'label': 'person', 'score': 0.87109375, 'center_x': 404, 'center_y': 239, 'bbox': (269, 1, 539, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+{'label': 'person', 'score': 0.83984375, 'center_x': 397, 'center_y': 239, 'bbox': (263, 1, 532, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+TX MOVE -> RIGHT,UP (14 bytes)
+{'label': 'person', 'score': 0.8828125, 'center_x': 404, 'center_y': 239, 'bbox': (269, 1, 539, 478)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+{'label': 'person', 'score': 0.7578125, 'center_x': 376, 'center_y': 239, 'bbox': (255, 0, 497, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.0, error_y=-73.0
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.87109375, 'center_x': 344, 'center_y': 240, 'bbox': (225, 2, 464, 479)}
+TILT=UP, bbox_center_y=240, target_y=168, filtered_y=167.4, error_y=-72.6
+TX MOVE -> CENTER,UP (15 bytes)
+FPS: 4.99, Frame Time: 200.4 ms
+{'label': 'person', 'score': 0.890625, 'center_x': 294, 'center_y': 239, 'bbox': (177, 0, 412, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=167.2, error_y=-72.8
+{'label': 'person', 'score': 0.890625, 'center_x': 283, 'center_y': 245, 'bbox': (180, 16, 387, 474)}
+TILT=UP, bbox_center_y=245, target_y=176, filtered_y=170.7, error_y=-69.3
+{'label': 'person', 'score': 0.90625, 'center_x': 279, 'center_y': 263, 'bbox': (181, 48, 378, 479)}
+TILT=UP, bbox_center_y=263, target_y=198, filtered_y=181.6, error_y=-58.4
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.87109375, 'center_x': 276, 'center_y': 266, 'bbox': (181, 53, 371, 479)}
+TILT=UP, bbox_center_y=266, target_y=202, filtered_y=189.8, error_y=-50.2
+{'label': 'person', 'score': 0.828125, 'center_x': 251, 'center_y': 275, 'bbox': (160, 74, 342, 477)}
+TILT=CENTER, bbox_center_y=275, target_y=215, filtered_y=199.9, error_y=-40.1
+TX MOVE -> HOLD,CENTER (17 bytes)
+FPS: 4.75, Frame Time: 210.4 ms
+{'label': 'person', 'score': 0.8828125, 'center_x': 251, 'center_y': 281, 'bbox': (158, 84, 344, 479)}
+TILT=CENTER, bbox_center_y=281, target_y=222, filtered_y=208.7, error_y=-31.3
+{'label': 'person', 'score': 0.8515625, 'center_x': 260, 'center_y': 281, 'bbox': (156, 87, 364, 475)}
+TILT=CENTER, bbox_center_y=281, target_y=222, filtered_y=214.0, error_y=-26.0
+{'label': 'person', 'score': 0.83984375, 'center_x': 320, 'center_y': 287, 'bbox': (218, 97, 422, 478)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=220.4, error_y=-19.6
+{'label': 'person', 'score': 0.90625, 'center_x': 375, 'center_y': 288, 'bbox': (280, 104, 470, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=225.1, error_y=-14.9
+{'label': 'person', 'score': 0.921875, 'center_x': 392, 'center_y': 288, 'bbox': (297, 104, 487, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=227.8, error_y=-12.2
+FPS: 4.70, Frame Time: 212.7 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 404, 'center_y': 287, 'bbox': (309, 97, 499, 478)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=228.7, error_y=-11.3
+{'label': 'person', 'score': 0.9453125, 'center_x': 407, 'center_y': 291, 'bbox': (313, 103, 502, 479)}
+TILT=CENTER, bbox_center_y=291, target_y=234, filtered_y=230.8, error_y=-9.2
+{'label': 'person', 'score': 0.953125, 'center_x': 415, 'center_y': 291, 'bbox': (319, 103, 512, 479)}
+TILT=CENTER, bbox_center_y=291, target_y=234, filtered_y=232.1, error_y=-7.9
+{'label': 'person', 'score': 0.9375, 'center_x': 431, 'center_y': 287, 'bbox': (333, 97, 530, 478)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=231.3, error_y=-8.7
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.9140625, 'center_x': 439, 'center_y': 287, 'bbox': (343, 97, 536, 478)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=230.8, error_y=-9.2
+FPS: 4.71, Frame Time: 212.5 ms
+{'label': 'person', 'score': 0.90625, 'center_x': 439, 'center_y': 287, 'bbox': (341, 97, 537, 478)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=230.5, error_y=-9.5
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.8984375, 'center_x': 439, 'center_y': 287, 'bbox': (339, 97, 539, 478)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=230.3, error_y=-9.7
+{'label': 'person', 'score': 0.8984375, 'center_x': 443, 'center_y': 287, 'bbox': (346, 100, 540, 474)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=230.2, error_y=-9.8
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.8984375, 'center_x': 443, 'center_y': 287, 'bbox': (345, 97, 541, 478)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=230.1, error_y=-9.9
+{'label': 'person', 'score': 0.95703125, 'center_x': 415, 'center_y': 286, 'bbox': (317, 93, 514, 479)}
+TILT=CENTER, bbox_center_y=286, target_y=228, filtered_y=229.3, error_y=-10.7
+TX MOVE -> RIGHT,HOLD (16 bytes)
+FPS: 4.70, Frame Time: 213.0 ms
+{'label': 'person', 'score': 0.95703125, 'center_x': 415, 'center_y': 286, 'bbox': (317, 93, 514, 479)}
+TILT=CENTER, bbox_center_y=286, target_y=228, filtered_y=228.8, error_y=-11.2
+{'label': 'person', 'score': 0.921875, 'center_x': 396, 'center_y': 281, 'bbox': (294, 91, 498, 472)}
+TILT=CENTER, bbox_center_y=281, target_y=224, filtered_y=226.9, error_y=-13.1
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.921875, 'center_x': 396, 'center_y': 291, 'bbox': (294, 103, 498, 479)}
+TILT=CENTER, bbox_center_y=291, target_y=234, filtered_y=229.7, error_y=-10.3
+{'label': 'person', 'score': 0.9453125, 'center_x': 359, 'center_y': 292, 'bbox': (263, 106, 456, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=232.2, error_y=-7.8
+{'label': 'person', 'score': 0.94921875, 'center_x': 363, 'center_y': 288, 'bbox': (263, 101, 463, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.7, error_y=-8.3
+TX MOVE -> CENTER,HOLD (17 bytes)
+FPS: 4.74, Frame Time: 211.0 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 324, 'center_y': 288, 'bbox': (224, 104, 424, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.8, error_y=-8.2
+{'label': 'person', 'score': 0.9140625, 'center_x': 324, 'center_y': 288, 'bbox': (222, 104, 426, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.9, error_y=-8.1
+{'label': 'person', 'score': 0.92578125, 'center_x': 311, 'center_y': 288, 'bbox': (213, 101, 409, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.5, error_y=-8.5
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 292, 'bbox': (211, 106, 404, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=233.3, error_y=-6.7
+{'label': 'person', 'score': 0.92578125, 'center_x': 307, 'center_y': 292, 'bbox': (209, 106, 406, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=234.4, error_y=-5.6
+FPS: 4.37, Frame Time: 228.7 ms
+{'label': 'person', 'score': 0.92578125, 'center_x': 303, 'center_y': 292, 'bbox': (205, 106, 402, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.0, error_y=-5.0
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 288, 'bbox': (205, 101, 409, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=233.4, error_y=-6.6
+{'label': 'person', 'score': 0.9375, 'center_x': 303, 'center_y': 292, 'bbox': (203, 106, 403, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=234.5, error_y=-5.5
+{'label': 'person', 'score': 0.92578125, 'center_x': 311, 'center_y': 288, 'bbox': (213, 101, 409, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=233.1, error_y=-6.9
+{'label': 'person', 'score': 0.93359375, 'center_x': 303, 'center_y': 292, 'bbox': (205, 106, 402, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=234.2, error_y=-5.8
+FPS: 4.67, Frame Time: 214.2 ms
+{'label': 'person', 'score': 0.92578125, 'center_x': 303, 'center_y': 292, 'bbox': (203, 106, 403, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=234.9, error_y=-5.1
+{'label': 'person', 'score': 0.92578125, 'center_x': 311, 'center_y': 288, 'bbox': (213, 104, 409, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=233.8, error_y=-6.2
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 292, 'bbox': (209, 106, 406, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=234.7, error_y=-5.3
+{'label': 'person', 'score': 0.93359375, 'center_x': 311, 'center_y': 288, 'bbox': (213, 101, 409, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=233.2, error_y=-6.8
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 292, 'bbox': (209, 106, 406, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=234.3, error_y=-5.7
+FPS: 4.73, Frame Time: 211.5 ms
+{'label': 'person', 'score': 0.92578125, 'center_x': 311, 'center_y': 288, 'bbox': (211, 101, 411, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=233.0, error_y=-7.0
+{'label': 'person', 'score': 0.93359375, 'center_x': 311, 'center_y': 288, 'bbox': (213, 101, 409, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=232.2, error_y=-7.8
+{'label': 'person', 'score': 0.92578125, 'center_x': 307, 'center_y': 292, 'bbox': (209, 106, 406, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=233.7, error_y=-6.3
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 288, 'bbox': (207, 101, 407, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=232.6, error_y=-7.4
+{'label': 'person', 'score': 0.92578125, 'center_x': 307, 'center_y': 288, 'bbox': (207, 101, 407, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=232.0, error_y=-8.0
+FPS: 4.68, Frame Time: 213.7 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 311, 'center_y': 288, 'bbox': (213, 101, 409, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.6, error_y=-8.4
+{'label': 'person', 'score': 0.92578125, 'center_x': 303, 'center_y': 292, 'bbox': (205, 106, 402, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=233.4, error_y=-6.6
+{'label': 'person', 'score': 0.9375, 'center_x': 311, 'center_y': 288, 'bbox': (211, 101, 411, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=232.4, error_y=-7.6
+{'label': 'person', 'score': 0.92578125, 'center_x': 307, 'center_y': 288, 'bbox': (207, 101, 407, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.8, error_y=-8.2
+{'label': 'person', 'score': 0.93359375, 'center_x': 311, 'center_y': 288, 'bbox': (211, 101, 411, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.5, error_y=-8.5
+FPS: 5.00, Frame Time: 200.2 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 311, 'center_y': 288, 'bbox': (211, 101, 411, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.3, error_y=-8.7
+{'label': 'person', 'score': 0.92578125, 'center_x': 307, 'center_y': 292, 'bbox': (209, 106, 406, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=233.2, error_y=-6.8
+{'label': 'person', 'score': 0.92578125, 'center_x': 303, 'center_y': 293, 'bbox': (205, 109, 402, 477)}
+TILT=CENTER, bbox_center_y=293, target_y=237, filtered_y=234.7, error_y=-5.3
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 288, 'bbox': (207, 101, 407, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=233.2, error_y=-6.8
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 292, 'bbox': (207, 106, 407, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=234.3, error_y=-5.7
+FPS: 5.01, Frame Time: 199.7 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 292, 'bbox': (207, 106, 407, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.0, error_y=-5.0
+{'label': 'person', 'score': 0.93359375, 'center_x': 303, 'center_y': 292, 'bbox': (203, 106, 403, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.4, error_y=-4.6
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 292, 'bbox': (205, 106, 409, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.6, error_y=-4.4
+{'label': 'person', 'score': 0.92578125, 'center_x': 303, 'center_y': 292, 'bbox': (205, 106, 402, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.8, error_y=-4.2
+{'label': 'person', 'score': 0.9375, 'center_x': 307, 'center_y': 288, 'bbox': (205, 101, 409, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=233.9, error_y=-6.1
+FPS: 5.07, Frame Time: 197.4 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 288, 'bbox': (207, 101, 407, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=232.7, error_y=-7.3
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 288, 'bbox': (207, 101, 407, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=232.0, error_y=-8.0
+{'label': 'person', 'score': 0.93359375, 'center_x': 303, 'center_y': 292, 'bbox': (205, 106, 402, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=233.6, error_y=-6.4
+{'label': 'person', 'score': 0.9375, 'center_x': 307, 'center_y': 288, 'bbox': (207, 101, 407, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=232.6, error_y=-7.4
+{'label': 'person', 'score': 0.93359375, 'center_x': 303, 'center_y': 292, 'bbox': (203, 106, 403, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=233.9, error_y=-6.1
+FPS: 5.03, Frame Time: 198.8 ms
+{'label': 'person', 'score': 0.9375, 'center_x': 307, 'center_y': 288, 'bbox': (207, 101, 407, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=232.8, error_y=-7.2
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 288, 'bbox': (207, 101, 407, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=232.1, error_y=-7.9
+{'label': 'person', 'score': 0.93359375, 'center_x': 303, 'center_y': 292, 'bbox': (205, 106, 402, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=233.6, error_y=-6.4
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 288, 'bbox': (207, 101, 407, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=232.6, error_y=-7.4
+{'label': 'person', 'score': 0.93359375, 'center_x': 303, 'center_y': 292, 'bbox': (203, 106, 403, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=233.9, error_y=-6.1
+FPS: 4.45, Frame Time: 224.6 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 303, 'center_y': 292, 'bbox': (203, 106, 403, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=234.8, error_y=-5.2
+{'label': 'person', 'score': 0.93359375, 'center_x': 303, 'center_y': 292, 'bbox': (203, 106, 403, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.3, error_y=-4.7
+{'label': 'person', 'score': 0.93359375, 'center_x': 303, 'center_y': 292, 'bbox': (205, 106, 402, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.6, error_y=-4.4
+{'label': 'person', 'score': 0.93359375, 'center_x': 307, 'center_y': 288, 'bbox': (205, 101, 409, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=233.7, error_y=-6.3
+{'label': 'person', 'score': 0.9375, 'center_x': 303, 'center_y': 292, 'bbox': (203, 106, 403, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=234.6, error_y=-5.4
+FPS: 4.56, Frame Time: 219.4 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 303, 'center_y': 292, 'bbox': (203, 106, 403, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.2, error_y=-4.8
+{'label': 'person', 'score': 0.93359375, 'center_x': 299, 'center_y': 291, 'bbox': (199, 103, 399, 479)}
+TILT=CENTER, bbox_center_y=291, target_y=234, filtered_y=234.7, error_y=-5.3
+{'label': 'person', 'score': 0.94140625, 'center_x': 299, 'center_y': 292, 'bbox': (199, 106, 399, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.2, error_y=-4.8
+{'label': 'person', 'score': 0.9375, 'center_x': 299, 'center_y': 291, 'bbox': (199, 103, 399, 479)}
+TILT=CENTER, bbox_center_y=291, target_y=234, filtered_y=234.7, error_y=-5.3
+{'label': 'person', 'score': 0.94140625, 'center_x': 295, 'center_y': 292, 'bbox': (195, 106, 396, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.2, error_y=-4.8
+FPS: 4.97, Frame Time: 201.3 ms
+{'label': 'person', 'score': 0.94921875, 'center_x': 299, 'center_y': 292, 'bbox': (199, 106, 399, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.5, error_y=-4.5
+{'label': 'person', 'score': 0.94921875, 'center_x': 295, 'center_y': 292, 'bbox': (195, 106, 396, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.7, error_y=-4.3
+{'label': 'person', 'score': 0.94921875, 'center_x': 295, 'center_y': 292, 'bbox': (195, 106, 396, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.8, error_y=-4.2
+{'label': 'person', 'score': 0.94921875, 'center_x': 295, 'center_y': 292, 'bbox': (195, 106, 396, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.9, error_y=-4.1
+{'label': 'person', 'score': 0.94140625, 'center_x': 299, 'center_y': 292, 'bbox': (201, 106, 398, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.9, error_y=-4.1
+FPS: 4.95, Frame Time: 202.0 ms
+{'label': 'person', 'score': 0.9453125, 'center_x': 295, 'center_y': 292, 'bbox': (197, 106, 394, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=236.0, error_y=-4.0
+{'label': 'person', 'score': 0.94140625, 'center_x': 299, 'center_y': 292, 'bbox': (199, 106, 399, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=236.0, error_y=-4.0
+{'label': 'person', 'score': 0.94921875, 'center_x': 295, 'center_y': 292, 'bbox': (195, 106, 396, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=236.0, error_y=-4.0
+{'label': 'person', 'score': 0.9453125, 'center_x': 299, 'center_y': 292, 'bbox': (199, 106, 399, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=236.0, error_y=-4.0
+{'label': 'person', 'score': 0.953125, 'center_x': 295, 'center_y': 291, 'bbox': (195, 103, 396, 479)}
+TILT=CENTER, bbox_center_y=291, target_y=234, filtered_y=235.2, error_y=-4.8
+FPS: 5.04, Frame Time: 198.4 ms
+{'label': 'person', 'score': 0.9453125, 'center_x': 299, 'center_y': 292, 'bbox': (199, 106, 399, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.5, error_y=-4.5
+{'label': 'person', 'score': 0.9453125, 'center_x': 303, 'center_y': 292, 'bbox': (201, 106, 405, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=235.7, error_y=-4.3
+{'label': 'person', 'score': 0.9375, 'center_x': 307, 'center_y': 288, 'bbox': (205, 101, 409, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=233.8, error_y=-6.2
+{'label': 'person', 'score': 0.92578125, 'center_x': 303, 'center_y': 287, 'bbox': (203, 97, 403, 478)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=232.3, error_y=-7.7
+{'label': 'person', 'score': 0.8984375, 'center_x': 315, 'center_y': 287, 'bbox': (211, 97, 419, 478)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=231.4, error_y=-8.6
+FPS: 4.96, Frame Time: 201.6 ms
+{'label': 'person', 'score': 0.9453125, 'center_x': 340, 'center_y': 287, 'bbox': (236, 97, 444, 478)}
+TILT=CENTER, bbox_center_y=287, target_y=230, filtered_y=230.8, error_y=-9.2
+{'label': 'person', 'score': 0.921875, 'center_x': 396, 'center_y': 293, 'bbox': (290, 110, 502, 477)}
+TILT=CENTER, bbox_center_y=293, target_y=238, filtered_y=233.7, error_y=-6.3
+{'label': 'person', 'score': 0.90625, 'center_x': 447, 'center_y': 293, 'bbox': (339, 113, 555, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=235.8, error_y=-4.2
+{'label': 'person', 'score': 0.92578125, 'center_x': 479, 'center_y': 293, 'bbox': (359, 110, 600, 477)}
+TILT=CENTER, bbox_center_y=293, target_y=238, filtered_y=236.7, error_y=-3.3
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.90625, 'center_x': 519, 'center_y': 293, 'bbox': (400, 109, 639, 477)}
+TILT=CENTER, bbox_center_y=293, target_y=237, filtered_y=236.8, error_y=-3.2
+FPS: 5.13, Frame Time: 195.0 ms
+{'label': 'person', 'score': 0.890625, 'center_x': 528, 'center_y': 281, 'bbox': (420, 87, 636, 475)}
+TILT=CENTER, bbox_center_y=281, target_y=222, filtered_y=230.9, error_y=-9.1
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.86328125, 'center_x': 539, 'center_y': 310, 'bbox': (441, 141, 638, 479)}
+TILT=CENTER, bbox_center_y=310, target_y=259, filtered_y=242.1, error_y=2.1
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.66796875, 'center_x': 565, 'center_y': 364, 'bbox': (494, 249, 637, 479)}
+TILT=CENTER, bbox_center_y=364, target_y=329, filtered_y=276.9, error_y=36.9
+FPS: 5.08, Frame Time: 196.8 ms
+[INFO] Target lost for 1 second
+FPS: 4.92, Frame Time: 203.3 ms
+FPS: 5.05, Frame Time: 198.0 ms
+FPS: 5.08, Frame Time: 196.7 ms
+FPS: 5.02, Frame Time: 199.1 ms
+FPS: 5.00, Frame Time: 199.8 ms
+FPS: 5.00, Frame Time: 199.9 ms
+FPS: 5.03, Frame Time: 198.9 ms
+FPS: 5.06, Frame Time: 197.5 ms
+FPS: 4.72, Frame Time: 211.9 ms
+FPS: 4.95, Frame Time: 202.2 ms
+FPS: 5.06, Frame Time: 197.8 ms
+FPS: 5.06, Frame Time: 197.6 ms
+FPS: 5.10, Frame Time: 196.0 ms
+FPS: 5.00, Frame Time: 200.1 ms
+FPS: 5.07, Frame Time: 197.3 ms
+FPS: 4.47, Frame Time: 223.9 ms
+FPS: 5.10, Frame Time: 196.2 ms
+{'label': 'person', 'score': 0.5859375, 'center_x': 50, 'center_y': 379, 'bbox': (0, 280, 100, 479)}
+TILT=DOWN, bbox_center_y=379, target_y=349, filtered_y=349.0, error_y=109.0
+TX MOVE -> LEFT,DOWN (15 bytes)
+{'label': 'person', 'score': 0.5234375, 'center_x': 63, 'center_y': 320, 'bbox': (7, 180, 119, 461)}
+TILT=DOWN, bbox_center_y=320, target_y=278, filtered_y=320.6, error_y=80.6
+{'label': 'person', 'score': 0.60546875, 'center_x': 67, 'center_y': 305, 'bbox': (4, 144, 130, 467)}
+TILT=DOWN, bbox_center_y=305, target_y=257, filtered_y=295.2, error_y=55.2
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.66796875, 'center_x': 72, 'center_y': 300, 'bbox': (4, 126, 140, 474)}
+TILT=CENTER, bbox_center_y=300, target_y=247, filtered_y=275.9, error_y=35.9
+TX MOVE -> LEFT,CENTER (17 bytes)
+FPS: 5.06, Frame Time: 197.4 ms
+{'label': 'person', 'score': 0.6875, 'center_x': 72, 'center_y': 300, 'bbox': (4, 126, 140, 474)}
+TILT=CENTER, bbox_center_y=300, target_y=247, filtered_y=264.3, error_y=24.3
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.6484375, 'center_x': 67, 'center_y': 299, 'bbox': (1, 129, 133, 470)}
+TILT=CENTER, bbox_center_y=299, target_y=248, filtered_y=257.8, error_y=17.8
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.890625, 'center_x': 87, 'center_y': 300, 'bbox': (1, 126, 174, 474)}
+TILT=CENTER, bbox_center_y=300, target_y=247, filtered_y=253.5, error_y=13.5
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.90625, 'center_x': 88, 'center_y': 300, 'bbox': (0, 126, 176, 474)}
+TILT=CENTER, bbox_center_y=300, target_y=247, filtered_y=250.9, error_y=10.9
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.90625, 'center_x': 127, 'center_y': 300, 'bbox': (27, 126, 227, 474)}
+TILT=CENTER, bbox_center_y=300, target_y=247, filtered_y=249.3, error_y=9.3
+TX MOVE -> LEFT,HOLD (15 bytes)
+FPS: 4.86, Frame Time: 205.7 ms
+{'label': 'person', 'score': 0.92578125, 'center_x': 132, 'center_y': 300, 'bbox': (30, 126, 234, 474)}
+TILT=CENTER, bbox_center_y=300, target_y=247, filtered_y=248.4, error_y=8.4
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.94921875, 'center_x': 147, 'center_y': 300, 'bbox': (49, 126, 246, 474)}
+TILT=CENTER, bbox_center_y=300, target_y=247, filtered_y=247.8, error_y=7.8
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.9453125, 'center_x': 175, 'center_y': 300, 'bbox': (73, 123, 277, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=247.1, error_y=7.1
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.92578125, 'center_x': 200, 'center_y': 300, 'bbox': (86, 123, 314, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=246.7, error_y=6.7
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.9375, 'center_x': 239, 'center_y': 300, 'bbox': (131, 123, 347, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=246.4, error_y=6.4
+FPS: 4.86, Frame Time: 205.6 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 255, 'center_y': 300, 'bbox': (147, 126, 363, 474)}
+TILT=CENTER, bbox_center_y=300, target_y=247, filtered_y=246.6, error_y=6.6
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.921875, 'center_x': 287, 'center_y': 299, 'bbox': (169, 119, 406, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=246.0, error_y=6.0
+{'label': 'person', 'score': 0.94140625, 'center_x': 315, 'center_y': 300, 'bbox': (203, 123, 427, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=246.0, error_y=6.0
+TX MOVE -> CENTER,HOLD (17 bytes)
+{'label': 'person', 'score': 0.9453125, 'center_x': 339, 'center_y': 299, 'bbox': (234, 119, 445, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.6, error_y=5.6
+{'label': 'person', 'score': 0.94140625, 'center_x': 375, 'center_y': 300, 'bbox': (265, 123, 485, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=245.8, error_y=5.8
+FPS: 5.01, Frame Time: 199.6 ms
+{'label': 'person', 'score': 0.9453125, 'center_x': 375, 'center_y': 300, 'bbox': (263, 123, 487, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=245.9, error_y=5.9
+{'label': 'person', 'score': 0.92578125, 'center_x': 392, 'center_y': 299, 'bbox': (286, 119, 498, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=245.5, error_y=5.5
+{'label': 'person', 'score': 0.8828125, 'center_x': 388, 'center_y': 288, 'bbox': (288, 104, 488, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=240.1, error_y=0.1
+{'label': 'person', 'score': 0.87109375, 'center_x': 384, 'center_y': 300, 'bbox': (284, 123, 484, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=242.5, error_y=2.5
+{'label': 'person', 'score': 0.890625, 'center_x': 387, 'center_y': 300, 'bbox': (279, 123, 495, 477)}
+TILT=CENTER, bbox_center_y=300, target_y=246, filtered_y=243.9, error_y=3.9
+FPS: 4.90, Frame Time: 204.2 ms
+{'label': 'person', 'score': 0.921875, 'center_x': 379, 'center_y': 299, 'bbox': (269, 119, 489, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=244.3, error_y=4.3
+{'label': 'person', 'score': 0.92578125, 'center_x': 379, 'center_y': 294, 'bbox': (279, 117, 479, 471)}
+TILT=CENTER, bbox_center_y=294, target_y=240, filtered_y=242.6, error_y=2.6
+{'label': 'person', 'score': 0.921875, 'center_x': 383, 'center_y': 293, 'bbox': (283, 113, 483, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=241.2, error_y=1.2
+{'label': 'person', 'score': 0.921875, 'center_x': 383, 'center_y': 293, 'bbox': (281, 113, 485, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=240.3, error_y=0.3
+{'label': 'person', 'score': 0.9140625, 'center_x': 383, 'center_y': 293, 'bbox': (275, 113, 491, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=239.8, error_y=-0.2
+FPS: 4.97, Frame Time: 201.4 ms
+{'label': 'person', 'score': 0.92578125, 'center_x': 383, 'center_y': 294, 'bbox': (281, 117, 485, 471)}
+TILT=CENTER, bbox_center_y=294, target_y=240, filtered_y=239.9, error_y=-0.1
+{'label': 'person', 'score': 0.9140625, 'center_x': 383, 'center_y': 293, 'bbox': (281, 113, 485, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=239.5, error_y=-0.5
+{'label': 'person', 'score': 0.9140625, 'center_x': 383, 'center_y': 293, 'bbox': (283, 113, 483, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=239.3, error_y=-0.7
+{'label': 'person', 'score': 0.921875, 'center_x': 379, 'center_y': 293, 'bbox': (275, 110, 483, 477)}
+TILT=CENTER, bbox_center_y=293, target_y=238, filtered_y=238.8, error_y=-1.2
+{'label': 'person', 'score': 0.90625, 'center_x': 384, 'center_y': 293, 'bbox': (278, 110, 490, 477)}
+TILT=CENTER, bbox_center_y=293, target_y=238, filtered_y=238.5, error_y=-1.5
+FPS: 5.04, Frame Time: 198.3 ms
+{'label': 'person', 'score': 0.9375, 'center_x': 408, 'center_y': 288, 'bbox': (292, 104, 524, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=235.9, error_y=-4.1
+{'label': 'person', 'score': 0.86328125, 'center_x': 456, 'center_y': 293, 'bbox': (336, 107, 576, 479)}
+TILT=CENTER, bbox_center_y=293, target_y=237, filtered_y=236.3, error_y=-3.7
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.86328125, 'center_x': 520, 'center_y': 279, 'bbox': (408, 80, 632, 479)}
+TILT=CENTER, bbox_center_y=279, target_y=219, filtered_y=229.4, error_y=-10.6
+{'label': 'person', 'score': 0.9375, 'center_x': 535, 'center_y': 277, 'bbox': (435, 76, 636, 479)}
+TILT=CENTER, bbox_center_y=277, target_y=217, filtered_y=224.4, error_y=-15.6
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.92578125, 'center_x': 539, 'center_y': 274, 'bbox': (443, 70, 636, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=219.9, error_y=-20.1
+TX MOVE -> RIGHT,HOLD (16 bytes)
+FPS: 4.98, Frame Time: 200.9 ms
+{'label': 'person', 'score': 0.87109375, 'center_x': 555, 'center_y': 275, 'bbox': (472, 74, 639, 477)}
+TILT=CENTER, bbox_center_y=275, target_y=215, filtered_y=217.9, error_y=-22.1
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.890625, 'center_x': 554, 'center_y': 275, 'bbox': (470, 74, 639, 477)}
+TILT=CENTER, bbox_center_y=275, target_y=215, filtered_y=216.8, error_y=-23.2
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.93359375, 'center_x': 543, 'center_y': 279, 'bbox': (450, 80, 637, 479)}
+TILT=CENTER, bbox_center_y=279, target_y=219, filtered_y=217.7, error_y=-22.3
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.90625, 'center_x': 539, 'center_y': 281, 'bbox': (443, 84, 636, 479)}
+TILT=CENTER, bbox_center_y=281, target_y=222, filtered_y=219.4, error_y=-20.6
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.90625, 'center_x': 520, 'center_y': 286, 'bbox': (412, 93, 628, 479)}
+TILT=CENTER, bbox_center_y=286, target_y=228, filtered_y=222.8, error_y=-17.2
+TX MOVE -> RIGHT,HOLD (16 bytes)
+FPS: 4.62, Frame Time: 216.6 ms
+{'label': 'person', 'score': 0.90625, 'center_x': 499, 'center_y': 281, 'bbox': (395, 84, 603, 479)}
+TILT=CENTER, bbox_center_y=281, target_y=222, filtered_y=222.5, error_y=-17.5
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.92578125, 'center_x': 468, 'center_y': 281, 'bbox': (375, 84, 561, 479)}
+TILT=CENTER, bbox_center_y=281, target_y=222, filtered_y=222.3, error_y=-17.7
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.86328125, 'center_x': 439, 'center_y': 286, 'bbox': (346, 93, 532, 479)}
+TILT=CENTER, bbox_center_y=286, target_y=228, filtered_y=224.6, error_y=-15.4
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.921875, 'center_x': 404, 'center_y': 286, 'bbox': (309, 93, 499, 479)}
+TILT=CENTER, bbox_center_y=286, target_y=228, filtered_y=225.9, error_y=-14.1
+{'label': 'person', 'score': 0.8984375, 'center_x': 388, 'center_y': 288, 'bbox': (290, 101, 486, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=228.0, error_y=-12.0
+TX MOVE -> RIGHT,HOLD (16 bytes)
+FPS: 5.07, Frame Time: 197.1 ms
+{'label': 'person', 'score': 0.953125, 'center_x': 359, 'center_y': 292, 'bbox': (263, 106, 456, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=231.2, error_y=-8.8
+{'label': 'person', 'score': 0.87109375, 'center_x': 319, 'center_y': 288, 'bbox': (219, 104, 419, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.5, error_y=-8.5
+TX MOVE -> CENTER,HOLD (17 bytes)
+{'label': 'person', 'score': 0.92578125, 'center_x': 307, 'center_y': 288, 'bbox': (212, 104, 402, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.7, error_y=-8.3
+{'label': 'person', 'score': 0.94921875, 'center_x': 287, 'center_y': 288, 'bbox': (191, 101, 384, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.4, error_y=-8.6
+{'label': 'person', 'score': 0.9453125, 'center_x': 283, 'center_y': 288, 'bbox': (183, 104, 384, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.7, error_y=-8.3
+FPS: 5.04, Frame Time: 198.4 ms
+{'label': 'person', 'score': 0.8984375, 'center_x': 256, 'center_y': 288, 'bbox': (159, 104, 353, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.8, error_y=-8.2
+{'label': 'person', 'score': 0.90625, 'center_x': 260, 'center_y': 288, 'bbox': (162, 104, 358, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.9, error_y=-8.1
+{'label': 'person', 'score': 0.90625, 'center_x': 256, 'center_y': 288, 'bbox': (156, 104, 356, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.9, error_y=-8.1
+{'label': 'person', 'score': 0.9140625, 'center_x': 256, 'center_y': 288, 'bbox': (159, 104, 353, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 256, 'center_y': 288, 'bbox': (159, 104, 353, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+FPS: 4.91, Frame Time: 203.5 ms
+{'label': 'person', 'score': 0.890625, 'center_x': 256, 'center_y': 288, 'bbox': (161, 104, 351, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+{'label': 'person', 'score': 0.90625, 'center_x': 256, 'center_y': 288, 'bbox': (159, 104, 353, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+{'label': 'person', 'score': 0.90625, 'center_x': 256, 'center_y': 288, 'bbox': (158, 104, 354, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+{'label': 'person', 'score': 0.90625, 'center_x': 256, 'center_y': 288, 'bbox': (159, 104, 353, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+{'label': 'person', 'score': 0.890625, 'center_x': 259, 'center_y': 288, 'bbox': (161, 104, 357, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+FPS: 4.69, Frame Time: 213.2 ms
+{'label': 'person', 'score': 0.8828125, 'center_x': 259, 'center_y': 288, 'bbox': (161, 104, 357, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+{'label': 'person', 'score': 0.890625, 'center_x': 255, 'center_y': 288, 'bbox': (158, 101, 352, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.6, error_y=-8.4
+{'label': 'person', 'score': 0.8984375, 'center_x': 255, 'center_y': 288, 'bbox': (158, 101, 352, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.4, error_y=-8.6
+{'label': 'person', 'score': 0.8984375, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.2, error_y=-8.8
+{'label': 'person', 'score': 0.8984375, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.1, error_y=-8.9
+FPS: 5.05, Frame Time: 198.1 ms
+{'label': 'person', 'score': 0.90625, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.1, error_y=-8.9
+{'label': 'person', 'score': 0.8984375, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.921875, 'center_x': 251, 'center_y': 288, 'bbox': (151, 101, 351, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.90625, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.8984375, 'center_x': 255, 'center_y': 288, 'bbox': (157, 101, 353, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+FPS: 5.00, Frame Time: 199.8 ms
+{'label': 'person', 'score': 0.8984375, 'center_x': 255, 'center_y': 288, 'bbox': (155, 101, 355, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.90625, 'center_x': 255, 'center_y': 288, 'bbox': (155, 101, 355, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.890625, 'center_x': 259, 'center_y': 288, 'bbox': (159, 104, 359, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.4, error_y=-8.6
+{'label': 'person', 'score': 0.890625, 'center_x': 259, 'center_y': 288, 'bbox': (159, 101, 359, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.2, error_y=-8.8
+{'label': 'person', 'score': 0.890625, 'center_x': 255, 'center_y': 288, 'bbox': (157, 101, 353, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.1, error_y=-8.9
+FPS: 4.98, Frame Time: 200.9 ms
+{'label': 'person', 'score': 0.8984375, 'center_x': 255, 'center_y': 288, 'bbox': (155, 104, 355, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.5, error_y=-8.5
+{'label': 'person', 'score': 0.890625, 'center_x': 255, 'center_y': 288, 'bbox': (157, 101, 353, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.3, error_y=-8.7
+{'label': 'person', 'score': 0.90625, 'center_x': 255, 'center_y': 288, 'bbox': (157, 101, 353, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.2, error_y=-8.8
+{'label': 'person', 'score': 0.90625, 'center_x': 255, 'center_y': 288, 'bbox': (157, 101, 353, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.1, error_y=-8.9
+{'label': 'person', 'score': 0.90625, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.1, error_y=-8.9
+FPS: 5.03, Frame Time: 198.9 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.921875, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.8984375, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+FPS: 5.01, Frame Time: 199.8 ms
+{'label': 'person', 'score': 0.90625, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.921875, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.921875, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+FPS: 5.03, Frame Time: 198.8 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 251, 'center_y': 288, 'bbox': (153, 104, 349, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.4, error_y=-8.6
+{'label': 'person', 'score': 0.8984375, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.2, error_y=-8.8
+{'label': 'person', 'score': 0.90625, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.1, error_y=-8.9
+{'label': 'person', 'score': 0.8984375, 'center_x': 255, 'center_y': 288, 'bbox': (158, 101, 352, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.1, error_y=-8.9
+FPS: 4.65, Frame Time: 215.2 ms
+{'label': 'person', 'score': 0.8984375, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.1, error_y=-8.9
+{'label': 'person', 'score': 0.90625, 'center_x': 255, 'center_y': 288, 'bbox': (157, 101, 353, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.890625, 'center_x': 255, 'center_y': 288, 'bbox': (157, 101, 353, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.8984375, 'center_x': 255, 'center_y': 288, 'bbox': (155, 101, 355, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.8984375, 'center_x': 255, 'center_y': 288, 'bbox': (155, 101, 355, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+FPS: 5.12, Frame Time: 195.5 ms
+{'label': 'person', 'score': 0.90625, 'center_x': 251, 'center_y': 288, 'bbox': (151, 101, 351, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.890625, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 251, 'center_y': 288, 'bbox': (153, 101, 349, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.9140625, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.90625, 'center_x': 251, 'center_y': 288, 'bbox': (154, 101, 348, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+FPS: 4.80, Frame Time: 208.3 ms
+{'label': 'person', 'score': 0.8984375, 'center_x': 255, 'center_y': 288, 'bbox': (157, 101, 353, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.8984375, 'center_x': 255, 'center_y': 288, 'bbox': (153, 101, 357, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.890625, 'center_x': 259, 'center_y': 288, 'bbox': (159, 101, 359, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.890625, 'center_x': 259, 'center_y': 288, 'bbox': (159, 101, 359, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.0, error_y=-9.0
+{'label': 'person', 'score': 0.90625, 'center_x': 260, 'center_y': 288, 'bbox': (162, 104, 358, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.4, error_y=-8.6
+FPS: 4.94, Frame Time: 202.5 ms
+{'label': 'person', 'score': 0.90625, 'center_x': 256, 'center_y': 288, 'bbox': (159, 104, 353, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.6, error_y=-8.4
+{'label': 'person', 'score': 0.9140625, 'center_x': 256, 'center_y': 288, 'bbox': (159, 104, 353, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.8, error_y=-8.2
+{'label': 'person', 'score': 0.8984375, 'center_x': 256, 'center_y': 288, 'bbox': (158, 104, 354, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.9, error_y=-8.1
+{'label': 'person', 'score': 0.90625, 'center_x': 256, 'center_y': 288, 'bbox': (158, 104, 354, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.9, error_y=-8.1
+{'label': 'person', 'score': 0.8984375, 'center_x': 256, 'center_y': 288, 'bbox': (158, 104, 354, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+FPS: 5.01, Frame Time: 199.8 ms
+{'label': 'person', 'score': 0.8984375, 'center_x': 256, 'center_y': 288, 'bbox': (158, 104, 354, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+{'label': 'person', 'score': 0.890625, 'center_x': 256, 'center_y': 288, 'bbox': (159, 104, 353, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=232.0, error_y=-8.0
+{'label': 'person', 'score': 0.87109375, 'center_x': 255, 'center_y': 288, 'bbox': (157, 101, 353, 475)}
+TILT=CENTER, bbox_center_y=288, target_y=231, filtered_y=231.6, error_y=-8.4
+{'label': 'person', 'score': 0.921875, 'center_x': 243, 'center_y': 288, 'bbox': (145, 104, 342, 472)}
+TILT=CENTER, bbox_center_y=288, target_y=232, filtered_y=231.8, error_y=-8.2
+{'label': 'person', 'score': 0.90625, 'center_x': 207, 'center_y': 292, 'bbox': (109, 106, 306, 479)}
+TILT=CENTER, bbox_center_y=292, target_y=236, filtered_y=233.5, error_y=-6.5
+TX MOVE -> LEFT,HOLD (15 bytes)
+FPS: 5.01, Frame Time: 199.6 ms
+{'label': 'person', 'score': 0.8828125, 'center_x': 140, 'center_y': 293, 'bbox': (22, 113, 258, 474)}
+TILT=CENTER, bbox_center_y=293, target_y=239, filtered_y=235.7, error_y=-4.3
+{'label': 'person', 'score': 0.83984375, 'center_x': 93, 'center_y': 350, 'bbox': (0, 224, 186, 476)}
+TILT=CENTER, bbox_center_y=350, target_y=312, filtered_y=266.2, error_y=26.2
+TX MOVE -> LEFT,HOLD (15 bytes)
+FPS: 3.90, Frame Time: 256.6 ms
+[INFO] Target lost for 1 second
+FPS: 5.13, Frame Time: 195.0 ms
+FPS: 4.92, Frame Time: 203.3 ms
+FPS: 5.08, Frame Time: 196.8 ms
+FPS: 4.64, Frame Time: 215.3 ms
+FPS: 5.02, Frame Time: 199.3 ms
+FPS: 4.90, Frame Time: 203.9 ms
+FPS: 4.98, Frame Time: 200.8 ms
+FPS: 4.95, Frame Time: 202.0 ms
+FPS: 5.05, Frame Time: 198.0 ms
+FPS: 5.01, Frame Time: 199.7 ms
+FPS: 4.99, Frame Time: 200.2 ms
+FPS: 4.98, Frame Time: 200.9 ms
+{'label': 'person', 'score': 0.6484375, 'center_x': 436, 'center_y': 394, 'bbox': (339, 309, 534, 479)}
+TILT=DOWN, bbox_center_y=394, target_y=368, filtered_y=368.0, error_y=128.0
+TX MOVE -> RIGHT,DOWN (16 bytes)
+{'label': 'person', 'score': 0.7734375, 'center_x': 422, 'center_y': 383, 'bbox': (332, 288, 513, 479)}
+TILT=DOWN, bbox_center_y=383, target_y=354, filtered_y=362.4, error_y=122.4
+{'label': 'person', 'score': 0.7578125, 'center_x': 442, 'center_y': 388, 'bbox': (325, 299, 559, 477)}
+TILT=DOWN, bbox_center_y=388, target_y=361, filtered_y=361.8, error_y=121.8
+TX MOVE -> RIGHT,DOWN (16 bytes)
+{'label': 'person', 'score': 0.7734375, 'center_x': 457, 'center_y': 394, 'bbox': (343, 313, 572, 476)}
+TILT=DOWN, bbox_center_y=394, target_y=370, filtered_y=365.1, error_y=125.1
+FPS: 5.09, Frame Time: 196.4 ms
+{'label': 'person', 'score': 0.7734375, 'center_x': 461, 'center_y': 391, 'bbox': (347, 305, 576, 477)}
+TILT=DOWN, bbox_center_y=391, target_y=365, filtered_y=365.1, error_y=125.1
+TX MOVE -> RIGHT,DOWN (16 bytes)
+{'label': 'person', 'score': 0.7578125, 'center_x': 470, 'center_y': 381, 'bbox': (366, 285, 575, 477)}
+TILT=DOWN, bbox_center_y=381, target_y=352, filtered_y=359.8, error_y=119.8
+{'label': 'person', 'score': 0.7890625, 'center_x': 451, 'center_y': 354, 'bbox': (349, 233, 554, 476)}
+TILT=DOWN, bbox_center_y=354, target_y=318, filtered_y=343.1, error_y=103.1
+TX MOVE -> RIGHT,DOWN (16 bytes)
+{'label': 'person', 'score': 0.81640625, 'center_x': 448, 'center_y': 329, 'bbox': (348, 179, 548, 479)}
+TILT=DOWN, bbox_center_y=329, target_y=284, filtered_y=319.5, error_y=79.5
+{'label': 'person', 'score': 0.95703125, 'center_x': 415, 'center_y': 305, 'bbox': (315, 135, 516, 476)}
+TILT=DOWN, bbox_center_y=305, target_y=254, filtered_y=293.3, error_y=53.3
+TX MOVE -> RIGHT,HOLD (16 bytes)
+FPS: 5.03, Frame Time: 198.8 ms
+{'label': 'person', 'score': 0.8984375, 'center_x': 396, 'center_y': 299, 'bbox': (278, 119, 514, 479)}
+TILT=CENTER, bbox_center_y=299, target_y=245, filtered_y=274.0, error_y=34.0
+TX MOVE -> HOLD,CENTER (17 bytes)
+{'label': 'person', 'score': 0.890625, 'center_x': 348, 'center_y': 293, 'bbox': (221, 110, 475, 477)}
+TILT=CENTER, bbox_center_y=293, target_y=238, filtered_y=259.6, error_y=19.6
+TX MOVE -> RIGHT,HOLD (16 bytes)
+{'label': 'person', 'score': 0.890625, 'center_x': 320, 'center_y': 293, 'bbox': (200, 110, 440, 477)}
+TILT=CENTER, bbox_center_y=293, target_y=238, filtered_y=250.9, error_y=10.9
+TX MOVE -> CENTER,HOLD (17 bytes)
+{'label': 'person', 'score': 0.8984375, 'center_x': 268, 'center_y': 281, 'bbox': (148, 87, 388, 475)}
+TILT=CENTER, bbox_center_y=281, target_y=222, filtered_y=239.4, error_y=-0.6
+{'label': 'person', 'score': 0.87109375, 'center_x': 271, 'center_y': 281, 'bbox': (142, 84, 401, 479)}
+TILT=CENTER, bbox_center_y=281, target_y=222, filtered_y=232.4, error_y=-7.6
+FPS: 5.04, Frame Time: 198.3 ms
+{'label': 'person', 'score': 0.8828125, 'center_x': 255, 'center_y': 286, 'bbox': (123, 93, 387, 479)}
+TILT=CENTER, bbox_center_y=286, target_y=228, filtered_y=230.7, error_y=-9.3
+{'label': 'person', 'score': 0.8984375, 'center_x': 247, 'center_y': 286, 'bbox': (120, 93, 374, 479)}
+TILT=CENTER, bbox_center_y=286, target_y=228, filtered_y=229.6, error_y=-10.4
+{'label': 'person', 'score': 0.86328125, 'center_x': 223, 'center_y': 281, 'bbox': (89, 87, 358, 475)}
+TILT=CENTER, bbox_center_y=281, target_y=222, filtered_y=226.6, error_y=-13.4
+{'label': 'person', 'score': 0.890625, 'center_x': 211, 'center_y': 284, 'bbox': (78, 91, 345, 477)}
+TILT=CENTER, bbox_center_y=284, target_y=226, filtered_y=226.3, error_y=-13.7
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.8984375, 'center_x': 171, 'center_y': 275, 'bbox': (44, 74, 298, 477)}
+TILT=CENTER, bbox_center_y=275, target_y=215, filtered_y=221.8, error_y=-18.2
+FPS: 4.85, Frame Time: 206.3 ms
+{'label': 'person', 'score': 0.86328125, 'center_x': 140, 'center_y': 274, 'bbox': (26, 70, 254, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=218.3, error_y=-21.7
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.8828125, 'center_x': 140, 'center_y': 274, 'bbox': (28, 70, 252, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=216.2, error_y=-23.8
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.890625, 'center_x': 140, 'center_y': 275, 'bbox': (28, 74, 252, 477)}
+TILT=CENTER, bbox_center_y=275, target_y=215, filtered_y=215.7, error_y=-24.3
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.87109375, 'center_x': 140, 'center_y': 274, 'bbox': (28, 70, 252, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=214.6, error_y=-25.4
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.921875, 'center_x': 171, 'center_y': 274, 'bbox': (57, 70, 285, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=214.0, error_y=-26.0
+TX MOVE -> LEFT,HOLD (15 bytes)
+FPS: 5.07, Frame Time: 197.3 ms
+{'label': 'person', 'score': 0.9140625, 'center_x': 171, 'center_y': 275, 'bbox': (60, 74, 283, 477)}
+TILT=CENTER, bbox_center_y=275, target_y=215, filtered_y=214.4, error_y=-25.6
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.828125, 'center_x': 200, 'center_y': 274, 'bbox': (92, 70, 308, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=213.8, error_y=-26.2
+{'label': 'person', 'score': 0.94140625, 'center_x': 231, 'center_y': 274, 'bbox': (120, 70, 343, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=213.5, error_y=-26.5
+TX MOVE -> LEFT,HOLD (15 bytes)
+{'label': 'person', 'score': 0.7890625, 'center_x': 255, 'center_y': 274, 'bbox': (145, 70, 365, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=213.3, error_y=-26.7
+{'label': 'person', 'score': 0.921875, 'center_x': 299, 'center_y': 269, 'bbox': (185, 64, 413, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=210.8, error_y=-29.2
+FPS: 5.03, Frame Time: 198.6 ms
+{'label': 'person', 'score': 0.81640625, 'center_x': 319, 'center_y': 274, 'bbox': (209, 70, 429, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=211.7, error_y=-28.3
+TX MOVE -> CENTER,HOLD (17 bytes)
+{'label': 'person', 'score': 0.8515625, 'center_x': 328, 'center_y': 276, 'bbox': (216, 75, 440, 477)}
+TILT=CENTER, bbox_center_y=276, target_y=215, filtered_y=213.0, error_y=-27.0
+{'label': 'person', 'score': 0.86328125, 'center_x': 328, 'center_y': 269, 'bbox': (218, 64, 438, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=210.6, error_y=-29.4
+{'label': 'person', 'score': 0.93359375, 'center_x': 355, 'center_y': 269, 'bbox': (244, 61, 467, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=208.8, error_y=-31.2
+{'label': 'person', 'score': 0.93359375, 'center_x': 351, 'center_y': 269, 'bbox': (240, 61, 463, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=207.7, error_y=-32.3
+FPS: 4.99, Frame Time: 200.6 ms
+{'label': 'person', 'score': 0.921875, 'center_x': 359, 'center_y': 269, 'bbox': (243, 64, 475, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=207.4, error_y=-32.6
+{'label': 'person', 'score': 0.9140625, 'center_x': 359, 'center_y': 269, 'bbox': (241, 64, 477, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=207.2, error_y=-32.8
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 269, 'bbox': (255, 61, 456, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.7, error_y=-33.3
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 274, 'bbox': (261, 70, 450, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=209.2, error_y=-30.8
+{'label': 'person', 'score': 0.9453125, 'center_x': 355, 'center_y': 273, 'bbox': (259, 67, 452, 479)}
+TILT=CENTER, bbox_center_y=273, target_y=211, filtered_y=209.9, error_y=-30.1
+FPS: 5.09, Frame Time: 196.3 ms
+{'label': 'person', 'score': 0.9375, 'center_x': 359, 'center_y': 269, 'bbox': (265, 64, 454, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=208.8, error_y=-31.2
+{'label': 'person', 'score': 0.9375, 'center_x': 355, 'center_y': 274, 'bbox': (261, 70, 450, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=210.5, error_y=-29.5
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 274, 'bbox': (261, 70, 450, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=211.5, error_y=-28.5
+{'label': 'person', 'score': 0.9375, 'center_x': 355, 'center_y': 274, 'bbox': (261, 70, 450, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=212.1, error_y=-27.9
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 274, 'bbox': (261, 70, 450, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=212.5, error_y=-27.5
+FPS: 5.04, Frame Time: 198.2 ms
+{'label': 'person', 'score': 0.9375, 'center_x': 355, 'center_y': 274, 'bbox': (262, 70, 449, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=212.7, error_y=-27.3
+{'label': 'person', 'score': 0.9453125, 'center_x': 355, 'center_y': 274, 'bbox': (261, 70, 450, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=212.8, error_y=-27.2
+{'label': 'person', 'score': 0.9453125, 'center_x': 355, 'center_y': 269, 'bbox': (259, 64, 452, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=210.5, error_y=-29.5
+{'label': 'person', 'score': 0.93359375, 'center_x': 355, 'center_y': 274, 'bbox': (261, 70, 450, 479)}
+TILT=CENTER, bbox_center_y=274, target_y=213, filtered_y=211.5, error_y=-28.5
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 269, 'bbox': (259, 61, 452, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=209.3, error_y=-30.7
+FPS: 4.83, Frame Time: 207.0 ms
+{'label': 'person', 'score': 0.9453125, 'center_x': 351, 'center_y': 273, 'bbox': (257, 67, 446, 479)}
+TILT=CENTER, bbox_center_y=273, target_y=211, filtered_y=210.0, error_y=-30.0
+{'label': 'person', 'score': 0.9453125, 'center_x': 351, 'center_y': 269, 'bbox': (255, 61, 448, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=208.4, error_y=-31.6
+{'label': 'person', 'score': 0.9453125, 'center_x': 351, 'center_y': 269, 'bbox': (255, 61, 448, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=207.4, error_y=-32.6
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 269, 'bbox': (255, 61, 448, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.9, error_y=-33.1
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 269, 'bbox': (255, 61, 448, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.5, error_y=-33.5
+FPS: 5.11, Frame Time: 195.8 ms
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 273, 'bbox': (257, 67, 446, 479)}
+TILT=CENTER, bbox_center_y=273, target_y=211, filtered_y=208.3, error_y=-31.7
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 269, 'bbox': (255, 61, 448, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=207.4, error_y=-32.6
+{'label': 'person', 'score': 0.9453125, 'center_x': 351, 'center_y': 273, 'bbox': (255, 67, 448, 479)}
+TILT=CENTER, bbox_center_y=273, target_y=211, filtered_y=208.8, error_y=-31.2
+{'label': 'person', 'score': 0.94921875, 'center_x': 351, 'center_y': 269, 'bbox': (255, 61, 448, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=207.7, error_y=-32.3
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 273, 'bbox': (255, 67, 448, 479)}
+TILT=CENTER, bbox_center_y=273, target_y=211, filtered_y=209.0, error_y=-31.0
+FPS: 4.85, Frame Time: 206.1 ms
+{'label': 'person', 'score': 0.9453125, 'center_x': 351, 'center_y': 269, 'bbox': (255, 61, 448, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=207.8, error_y=-32.2
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 269, 'bbox': (255, 61, 448, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=207.1, error_y=-32.9
+{'label': 'person', 'score': 0.9375, 'center_x': 355, 'center_y': 269, 'bbox': (261, 61, 450, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.7, error_y=-33.3
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 269, 'bbox': (261, 61, 450, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.4, error_y=-33.6
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 269, 'bbox': (261, 64, 450, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=206.6, error_y=-33.4
+FPS: 5.08, Frame Time: 196.9 ms
+{'label': 'person', 'score': 0.9375, 'center_x': 355, 'center_y': 273, 'bbox': (261, 67, 450, 479)}
+TILT=CENTER, bbox_center_y=273, target_y=211, filtered_y=208.4, error_y=-31.6
+{'label': 'person', 'score': 0.9375, 'center_x': 359, 'center_y': 269, 'bbox': (265, 64, 454, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=207.8, error_y=-32.2
+{'label': 'person', 'score': 0.9375, 'center_x': 359, 'center_y': 269, 'bbox': (265, 61, 454, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=207.1, error_y=-32.9
+{'label': 'person', 'score': 0.93359375, 'center_x': 359, 'center_y': 269, 'bbox': (265, 61, 454, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.7, error_y=-33.3
+{'label': 'person', 'score': 0.92578125, 'center_x': 359, 'center_y': 269, 'bbox': (265, 61, 454, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.4, error_y=-33.6
+FPS: 5.04, Frame Time: 198.3 ms
+{'label': 'person', 'score': 0.921875, 'center_x': 367, 'center_y': 269, 'bbox': (274, 61, 460, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.2, error_y=-33.8
+{'label': 'person', 'score': 0.90625, 'center_x': 371, 'center_y': 269, 'bbox': (276, 64, 466, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=206.5, error_y=-33.5
+{'label': 'person', 'score': 0.890625, 'center_x': 371, 'center_y': 269, 'bbox': (276, 61, 466, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.3, error_y=-33.7
+{'label': 'person', 'score': 0.8984375, 'center_x': 371, 'center_y': 269, 'bbox': (276, 61, 466, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.2, error_y=-33.8
+{'label': 'person', 'score': 0.8984375, 'center_x': 371, 'center_y': 269, 'bbox': (278, 61, 464, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.1, error_y=-33.9
+FPS: 4.35, Frame Time: 229.6 ms
+{'label': 'person', 'score': 0.890625, 'center_x': 371, 'center_y': 269, 'bbox': (278, 64, 464, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=206.5, error_y=-33.5
+{'label': 'person', 'score': 0.90625, 'center_x': 371, 'center_y': 269, 'bbox': (278, 64, 464, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=206.7, error_y=-33.3
+{'label': 'person', 'score': 0.90625, 'center_x': 371, 'center_y': 269, 'bbox': (276, 64, 466, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=206.8, error_y=-33.2
+{'label': 'person', 'score': 0.90625, 'center_x': 367, 'center_y': 269, 'bbox': (274, 64, 460, 474)}
+TILT=CENTER, bbox_center_y=269, target_y=207, filtered_y=206.9, error_y=-33.1
+{'label': 'person', 'score': 0.93359375, 'center_x': 363, 'center_y': 269, 'bbox': (268, 61, 458, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.5, error_y=-33.5
+FPS: 4.97, Frame Time: 201.3 ms
+{'label': 'person', 'score': 0.93359375, 'center_x': 363, 'center_y': 269, 'bbox': (268, 61, 458, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.3, error_y=-33.7
+{'label': 'person', 'score': 0.9453125, 'center_x': 359, 'center_y': 269, 'bbox': (265, 61, 454, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.2, error_y=-33.8
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 273, 'bbox': (261, 67, 450, 479)}
+TILT=CENTER, bbox_center_y=273, target_y=211, filtered_y=208.1, error_y=-31.9
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 269, 'bbox': (259, 61, 452, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=207.3, error_y=-32.7
+{'label': 'person', 'score': 0.9453125, 'center_x': 355, 'center_y': 269, 'bbox': (259, 61, 452, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=206.8, error_y=-33.2
+FPS: 4.85, Frame Time: 206.3 ms
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 268, 'bbox': (259, 57, 452, 479)}
+TILT=CENTER, bbox_center_y=268, target_y=204, filtered_y=205.7, error_y=-34.3
+{'label': 'person', 'score': 0.94140625, 'center_x': 355, 'center_y': 269, 'bbox': (259, 61, 452, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=205.8, error_y=-34.2
+{'label': 'person', 'score': 0.9453125, 'center_x': 351, 'center_y': 269, 'bbox': (255, 61, 448, 478)}
+TILT=CENTER, bbox_center_y=269, target_y=206, filtered_y=205.9, error_y=-34.1
+{'label': 'person', 'score': 0.94140625, 'center_x': 351, 'center_y': 268, 'bbox': (255, 57, 448, 479)}
+TILT=CENTER, bbox_center_y=268, target_y=204, filtered_y=205.1, error_y=-34.9
+{'label': 'person', 'score': 0.9453125, 'center_x': 351, 'center_y': 268, 'bbox': (255, 57, 448, 479)}
+TILT=CENTER, bbox_center_y=268, target_y=204, filtered_y=204.7, error_y=-35.3
+FPS: 5.03, Frame Time: 198.7 ms
+{'label': 'person', 'score': 0.9453125, 'center_x': 347, 'center_y': 268, 'bbox': (249, 57, 446, 479)}
+TILT=CENTER, bbox_center_y=268, target_y=204, filtered_y=204.4, error_y=-35.6
+{'label': 'person', 'score': 0.9375, 'center_x': 343, 'center_y': 263, 'bbox': (245, 51, 442, 476)}
+TILT=CENTER, bbox_center_y=263, target_y=199, filtered_y=202.2, error_y=-37.8
+{'label': 'person', 'score': 0.9140625, 'center_x': 340, 'center_y': 264, 'bbox': (240, 52, 440, 477)}
+TILT=CENTER, bbox_center_y=264, target_y=200, filtered_y=201.3, error_y=-38.7
+{'label': 'person', 'score': 0.86328125, 'center_x': 339, 'center_y': 251, 'bbox': (232, 27, 447, 476)}
+TILT=CENTER, bbox_center_y=251, target_y=184, filtered_y=194.4, error_y=-45.6
+{'label': 'person', 'score': 0.81640625, 'center_x': 364, 'center_y': 243, 'bbox': (236, 7, 493, 479)}
+TILT=CENTER, bbox_center_y=243, target_y=172, filtered_y=185.4, error_y=-54.6
+FPS: 4.74, Frame Time: 211.2 ms
+{'label': 'person', 'score': 0.90625, 'center_x': 372, 'center_y': 239, 'bbox': (171, 1, 574, 478)}
+TILT=CENTER, bbox_center_y=239, target_y=167, filtered_y=178.1, error_y=-61.9
+{'label': 'person', 'score': 0.95703125, 'center_x': 341, 'center_y': 239, 'bbox': (101, 2, 582, 477)}
+TILT=CENTER, bbox_center_y=239, target_y=168, filtered_y=174.0, error_y=-66.0
+{'label': 'person', 'score': 0.9375, 'center_x': 263, 'center_y': 239, 'bbox': (0, 0, 527, 479)}
+TILT=CENTER, bbox_center_y=239, target_y=167, filtered_y=171.2, error_y=-68.8
+{'label': 'person', 'score': 0.828125, 'center_x': 258, 'center_y': 239, 'bbox': (4, 0, 512, 479)}
+TILT=UP, bbox_center_y=239, target_y=167, filtered_y=169.5, error_y=-70.5
+TX MOVE -> HOLD,UP (13 bytes)
+{'label': 'person', 'score': 0.7578125, 'center_x': 269, 'center_y': 239, 'bbox': (6, 2, 533, 477)}
+TILT=UP, bbox_center_y=239, target_y=168, filtered_y=168.9, error_y=-71.1
+FPS: 4.99, Frame Time: 200.5 ms
+{'label': 'person', 'score': 0.56640625, 'center_x': 319, 'center_y': 239, 'bbox': (9, 2, 630, 477)}
+TILT=UP, bbox_center_y=239, target_y=168, filtered_y=168.6, error_y=-71.4
+TX MOVE -> HOLD,UP (13 bytes)
+[INFO] Cleaning up...
+[INFO] Serial port closed
+[INFO] Camera released
+
+========== Tracking Summary ==========
+Total frames        : 792
+Detected frames     : 509
+Average FPS         : 4.88
+Average PAN error   : 61.94 px
+Average TILT error  : 29.58 px
+Target lost events  : 4
+UART commands sent  : 110
+======================================
