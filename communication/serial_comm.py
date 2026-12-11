@@ -70,3 +70,11 @@ def send_move(ser, pan_direction, tilt_direction):
     packet = create_packet("MOVE", payload)
 
     return ser.write(packet)
+
+def send_heartbeat(ser):
+    packet = create_packet("SYS", "ALIVE")
+    return ser.write(packet)
+
+def send_system_resume(ser):
+    packet = create_packet("SYS", "RESUME")
+    return ser.write(packet)

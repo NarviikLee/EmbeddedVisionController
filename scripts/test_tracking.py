@@ -19,13 +19,19 @@ def person(x=320, y=240, score=.9):
 
 
 def run_loop(results, times, options=("--headless",), interrupted=False,
-             path="scripts/test_input.py"):
+             path="scripts/test_input.py", keys=None):
     frame = np.zeros((480, 640, 3), dtype=np.uint8)
     camera, port = Mock(), Mock()
     camera.isOpened.return_value = True
     port.is_open = True
-    port.write.side_effect = len
     clock = [0.0]
+    port.packet_times = []
+
+    def write(packet):
+        port.packet_times.append((clock[0], packet))
+        return len(packet)
+
+    port.write.side_effect = write
     reads = iter(times)
 
     def read():
@@ -52,7 +58,7 @@ def run_loop(results, times, options=("--headless",), interrupted=False,
         mocked("communication.serial_comm.connect_serial", return_value=port)
         mocked("cv2.VideoCapture", return_value=camera)
         show = mocked("cv2.imshow")
-        mocked("cv2.waitKey", return_value=-1)
+        mocked("cv2.waitKey", side_effect=keys) if keys is not None else mocked("cv2.waitKey", return_value=-1)
         destroy = mocked("cv2.destroyAllWindows")
         with contextlib.redirect_stdout(output):
             runpy.run_path(path, run_name="__main__")
@@ -123,13 +129,13 @@ class TrackingTests(unittest.TestCase):
 
     def test_independent_repeat_intervals(self):
         output, port, _, _ = self.checked_loop([[person(100,100)]]*5, [0,.19,.201,.39,.402])
-        self.assertEqual([c.args[0] for c in port.write.call_args_list],
+        self.assertEqual([c.args[0] for c in port.write.call_args_list if c.args[0].startswith(b"MOVE:")],
                          [b"MOVE:LEFT,UP\n", b"MOVE:LEFT,HOLD\n", b"MOVE:LEFT,UP\n"])
         self.assertIn("UART commands sent  : 3", output)
 
     def test_center_suppressed_and_startup_once(self):
         output, port, show, destroy = self.checked_loop([[person()]]*3, [0,.5,1.5])
-        self.assertEqual([c.args[0] for c in port.write.call_args_list], [b"MOVE:CENTER,CENTER\n"])
+        self.assertEqual([c.args[0] for c in port.write.call_args_list if c.args[0].startswith(b"MOVE:")], [b"MOVE:CENTER,CENTER\n"])
         self.assertEqual(output.count("[CONFIG] started_at="), 1)
         for expected in ["camera=640x480", "PAN enter=60 exit=85 alpha=0.4",
                          "TILT enter=45 exit=70 alpha=0.4", "STEP=unknown (firmware-managed)",
@@ -144,13 +150,13 @@ class TrackingTests(unittest.TestCase):
         output, port, _, _ = self.checked_loop(
             [[person(100,100)], [], [], [], [person(540,380)]], [0,.5,1,1.1,1.2])
         self.assertEqual(output.count("[INFO] Target lost for 1 second"), 1)
-        self.assertEqual([c.args[0] for c in port.write.call_args_list],
+        self.assertEqual([c.args[0] for c in port.write.call_args_list if c.args[0].startswith(b"MOVE:")],
                          [b"MOVE:LEFT,UP\n", b"MOVE:RIGHT,DOWN\n"])
         self.assertIn("Target lost events  : 1", output)
 
     def test_no_target_never_sends_or_logs_loss(self):
         output, port, _, _ = self.checked_loop([[],[]], [0,3])
-        port.write.assert_not_called()
+        self.assertFalse(any(c.args[0].startswith(b"MOVE:") for c in port.write.call_args_list))
         self.assertNotIn("[INFO] Target lost", output)
 
     def test_gui_verbose_and_interrupt_cleanup(self):
@@ -159,6 +165,36 @@ class TrackingTests(unittest.TestCase):
         destroy.assert_called_once()
         self.assertIn("Stopped by user", output)
         self.assertIn("'label': 'person'", output)
+
+    def test_sys_packet_formats(self):
+        from communication.serial_comm import send_heartbeat, send_system_resume
+        for send, expected in [(send_heartbeat, b"SYS:ALIVE\n"),
+                               (send_system_resume, b"SYS:RESUME\n")]:
+            port = Mock()
+            port.write.return_value = len(expected)
+            self.assertEqual(send(port), len(expected))
+            port.write.assert_called_once_with(expected)
+
+    def test_periodic_sys_without_target(self):
+        times = [0, .49, .5, .99, 1.0, 1.49, 1.5, 2.0]
+        _, port, _, _ = self.checked_loop([[]]*len(times), times)
+        self.assertEqual([t for t,p in port.packet_times if p == b"SYS:ALIVE\n"], [.5,1.0,1.5,2.0])
+        self.assertEqual([t for t,p in port.packet_times if p == b"SYS:RESUME\n"], [1.0,2.0])
+
+    def test_pause_keeps_heartbeat_and_blocks_move_resume(self):
+        times = [0,.5,1,1.5,2,2.5,3,3.5]
+        output, port, camera, _, _ = run_loop(
+            [[person()]]*3, times, options=(),
+            keys=[ord(" "),-1,-1,-1,-1,ord(" "),-1,ord("q")])
+        self.assertNotIn("Unexpected error", output)
+        self.assertIn("Tracking PAUSED", output)
+        self.assertIn("Tracking RESUMED", output)
+        paused = [(t,p) for t,p in port.packet_times if 0 < t <= 2.5]
+        self.assertEqual(paused, [(t,b"SYS:ALIVE\n") for t in [.5,1,1.5,2,2.5]])
+        self.assertEqual([t for t,p in port.packet_times if p == b"SYS:RESUME\n"], [3])
+        self.assertEqual([t for t,p in port.packet_times if p.startswith(b"MOVE:")], [0,0,3])
+        camera.release.assert_called_once()
+        port.close.assert_called_once()
 
 
 if __name__ == "__main__":
