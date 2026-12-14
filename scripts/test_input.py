@@ -20,6 +20,7 @@ from communication.serial_comm import (
     send_move,
     send_heartbeat,
     send_system_resume,
+    receive_available_packets,
 )
 
 MODEL_PATH = "models/efficientdet_lite0.tflite"
@@ -117,7 +118,8 @@ if __name__ == "__main__":
     target_lost_count = 0
 
     tracking_enabled = True
-    # stm32_state = "UNKNOWN"
+    stm32_state = "UNKNOWN"
+    rx_buffer = bytearray()
     last_space_time = -float("inf")
     SPACE_DEBOUNCE = 0.35
     try:
@@ -136,6 +138,22 @@ if __name__ == "__main__":
         last_resume_time = time.monotonic()
 
         while True:
+            for command, payload in receive_available_packets(ser, rx_buffer):
+                if command == "SYS" and payload in {"ACTIVE", "SAFE_HOLD", "READY"}:
+                    if payload != stm32_state:
+                        stm32_state = payload
+                        print(f"[STM32] {stm32_state}")
+                        if stm32_state in {"SAFE_HOLD", "ACTIVE"}:
+                            filtered_center_x = None
+                            filtered_center_y = None
+                            previous_pan_direction = "CENTER"
+                            previous_tilt_direction = "CENTER"
+                            last_sent_pan_direction = None
+                            last_sent_tilt_direction = None
+                            last_pan_move_time = 0.0
+                            last_tilt_move_time = 0.0
+                            last_target_seen_time = None
+                            target_lost = False
             start_time = time.monotonic()
 
             ret, frame = cap.read()
@@ -385,7 +403,7 @@ if __name__ == "__main__":
                     total_pan_error += abs(pan_error)
                     total_tilt_error += abs(tilt_error)
 
-                    if should_send_pan or should_send_tilt:
+                    if stm32_state == "ACTIVE" and (should_send_pan or should_send_tilt):
 
                         pan_command = (
                             pan_direction if should_send_pan else "HOLD"
@@ -444,7 +462,7 @@ if __name__ == "__main__":
                 if args.verbose:
                     print(f"[HEARTBEAT] SYS:ALIVE ({sent_bytes} bytes)")
             now = time.monotonic()
-            if tracking_enabled and now - last_resume_time >= RESUME_INTERVAL:
+            if (tracking_enabled and stm32_state == "READY" and now - last_resume_time >= RESUME_INTERVAL):
                 sent_bytes = send_system_resume(ser)
 
                 if sent_bytes <= 0:
@@ -478,6 +496,9 @@ if __name__ == "__main__":
                 cv2.putText(display_frame, status, (10, 30),
                             cv2.FONT_HERSHEY_SIMPLEX, 0.8,
                             (0, 255, 0) if tracking_enabled else (0, 165, 255), 2)
+                cv2.putText(display_frame, f"STM32: {stm32_state}", (10, 60),
+                            cv2.FONT_HERSHEY_SIMPLEX, 0.8,
+                            (0, 255, 0) if stm32_state == "ACTIVE" else (0, 165, 255), 2)
                 cv2.imshow("Camera", display_frame)
 
                 key = cv2.waitKey(1) & 0xFF
@@ -488,13 +509,14 @@ if __name__ == "__main__":
                     if now - last_space_time >= SPACE_DEBOUNCE:
                         last_space_time = now
                         if tracking_enabled:
-                            # 서보를 기계적으로 중앙 복귀시키는 명령이 아니라 이동 중지 요청
-                            sent_bytes = send_move(ser, "CENTER", "CENTER")
-                            if sent_bytes <= 0:
-                                raise RuntimeError("Failed to send pause stop command")
-                            uart_command_count += 1
+                            if stm32_state == "ACTIVE":
+                                sent_bytes = send_move(ser, "CENTER", "CENTER")
+                                if sent_bytes <= 0:
+                                    raise RuntimeError("Failed to send pause stop command")
+                                uart_command_count += 1
+
                             tracking_enabled = False
-                            print("[INFO] Tracking PAUSED (MOVE:CENTER,CENTER sent)")
+                            print("[INFO] Tracking PAUSED")
                         else:
                             # 재개 시 이전 EMA/이동 판단 및 송신 상태 제거
                             filtered_center_x = None
